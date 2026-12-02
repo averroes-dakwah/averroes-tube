@@ -521,5 +521,124 @@ window.CLIPS=[
    "size": 1.2,
    "ver": 1795902786
   }
+ },
+ {
+  "id": 31,
+  "slug": "ai-bukan-mukallaf",
+  "title": "AI bukan mukallaf, tapi bisa bekerja",
+  "main": "fida",
+  "also": [],
+  "dur": 47,
+  "qa": false,
+  "desc": "AI tidak terkena beban hukum seperti manusia yang baligh dan berakal. Ust. Fida' menjelaskan kenapa AI tetap bisa dipakai bekerja, dan siapa yang memikul tanggung jawabnya.",
+  "size": 1.7,
+  "ver": 1796139602,
+  "alt": {
+   "dur": 57,
+   "size": 1.5,
+   "ver": 1796136490
+  }
+ },
+ {
+  "id": 32,
+  "slug": "apakah-ai-netral",
+  "title": "Benarkah AI itu netral?",
+  "main": "fida",
+  "also": [],
+  "dur": 57,
+  "qa": false,
+  "desc": "Benarkah AI itu netral? Ust. Fida' membahas bahwa hukum AI kembali pada penggunaannya, dan kenapa alat ini tidak sepenuhnya bebas nilai.",
+  "size": 2.1,
+  "ver": 1796140454,
+  "alt": {
+   "dur": 78,
+   "size": 2.1,
+   "ver": 1796136490
+  }
+ },
+ {
+  "id": 33,
+  "slug": "ijtihad-tidak-membatalkan",
+  "title": "Ijtihad baru tidak membatalkan ijtihad lama",
+  "main": "fida",
+  "also": [],
+  "dur": 34,
+  "qa": false,
+  "desc": "Kaidah usul fikih: ijtihad baru tidak membatalkan ijtihad yang lama. Ust. Fida' menerapkannya pada fatwa dan pendapat seputar AI.",
+  "size": 1.5,
+  "ver": 1796140998,
+  "alt": {
+   "dur": 38,
+   "size": 1.2,
+   "ver": 1796136490
+  }
+ },
+ {
+  "id": 34,
+  "slug": "nama-pada-karya-ai",
+  "title": "Mencantumkan nama pada karya AI, bolehkah?",
+  "main": "fida",
+  "also": [],
+  "dur": 54,
+  "qa": false,
+  "desc": "Bolehkah mencantumkan nama sendiri pada karya yang dibuat dengan AI? Ust. Fida' menimbang dari sisi kejujuran dan 'urf yang berlaku.",
+  "size": 2.3,
+  "ver": 1796141874,
+  "alt": {
+   "dur": 65,
+   "size": 1.9,
+   "ver": 1796136490
+  }
+ },
+ {
+  "id": 35,
+  "slug": "dalil-klaim-karya",
+  "title": "Ayat dan hadis tentang mengakui karya",
+  "main": "fida",
+  "also": [],
+  "dur": 37,
+  "qa": false,
+  "desc": "Ust. Fida' membacakan hadis tentang orang yang mengaku memiliki apa yang tidak ia miliki, dan ayat Ali Imran 188 tentang orang yang ingin dipuji atas apa yang tidak ia kerjakan.",
+  "size": 1.4,
+  "ver": 1796143206,
+  "alt": {
+   "dur": 45,
+   "size": 1.3,
+   "ver": 1796136490
+  }
+ },
+ {
+  "id": 36,
+  "slug": "perlukah-tulis-dibantu-ai",
+  "title": "Perlukah menulis \"dibantu AI\"?",
+  "main": "fida",
+  "also": [],
+  "dur": 38,
+  "qa": false,
+  "desc": "Perlukah menulis keterangan \"dibantu AI\" pada karya kita? Ust. Fida' menjelaskan kapan keterangan itu dibutuhkan, misalnya pada buku dan jurnal.",
+  "size": 1.6,
+  "ver": 1796142708,
+  "alt": {
+   "dur": 47,
+   "size": 1.4,
+   "ver": 1796136490
+  }
+ },
+ {
+  "id": 37,
+  "slug": "kapan-referensi-wajib",
+  "title": "Kapan referensi wajib dicantumkan?",
+  "main": "fida",
+  "also": [],
+  "dur": 33,
+  "qa": false,
+  "desc": "Kapan referensi wajib dicantumkan? Ust. Fida' menjawab pertanyaan peserta tentang sumber dan rujukan saat menulis dengan bantuan AI.",
+  "size": 1.3,
+  "ver": 1796143796,
+  "alt": {
+   "dur": 36,
+   "size": 1.0,
+   "ver": 1796136490
+  }
  }
 ];
