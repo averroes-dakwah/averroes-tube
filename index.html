@@ -104,6 +104,9 @@ body.watching.drawer .header .h-center,body.watching.drawer .header .h-right{dis
 .ep-band .more{margin-left:auto;flex:none}
 .ep-sep{border:0;border-top:1px solid var(--line);margin:8px 24px 0}
 .badge{position:absolute;left:8px;top:8px;z-index:1;background:rgba(0,0,0,.78);color:#fff;font-size:11px;font-weight:700;letter-spacing:.6px;padding:2px 6px;border-radius:4px}
+.ar-head{margin:4px 24px 0;padding:14px 0 0;border-top:1px dashed var(--line)}
+.ar-head h2{margin:0;font-size:18px;font-weight:700}
+.ar-head p{margin:2px 0 0;color:var(--fg2)}
 .arsip-note{margin:12px 24px 0;padding:10px 14px;border-radius:10px;background:var(--box);color:var(--fg2);line-height:20px}
 .s-item .ep-dot{width:24px;height:24px;border-radius:6px;color:#fff;display:grid;place-items:center;font:900 11px Arial,sans-serif;flex:none}
 
@@ -145,7 +148,7 @@ body.watching.drawer .header .h-center,body.watching.drawer .header .h-right{dis
 @media (max-width:1016px){ .watch{grid-template-columns:minmax(0,1fr)} }
 @media (max-width:792px){ .mini{display:none!important} main{margin-left:0!important} .h-center{margin:0 8px} }
 @media (max-width:656px){
-  .ep-band{margin:12px 12px 4px;padding:12px 14px;gap:12px} .ep-band h2{font-size:17px;line-height:22px} .ep-band .no{width:44px;height:44px} .ep-band .more{display:none} .ep-sep{margin:8px 12px 0} .arsip-note{margin:12px 12px 0}
+  .ep-band{margin:12px 12px 4px;padding:12px 14px;gap:12px} .ep-band h2{font-size:17px;line-height:22px} .ep-band .no{width:44px;height:44px} .ep-band .more{display:none} .ep-sep{margin:8px 12px 0} .ar-head{margin:4px 12px 0} .arsip-note{margin:12px 12px 0}
   .header{padding:0 8px} .logo-sub{display:none}
   .h-center{flex:none;margin:0 0 0 auto} .search{display:none} .m-search-btn{display:grid}
   .pill.ig span{display:none} .pill.ig{width:40px;padding:0;justify-content:center;background:none} .pill.ig svg{margin:0}
@@ -292,6 +295,8 @@ function renderHome(r){
       if(!list.length) return;
       if(!first) h+='<hr class="ep-sep">'; first=false;
       h+=band(e,true)+grid(list);
+      var ar=r.f==="qa"?[]:CLIPS.filter(function(c){return inEp(c,e)&&c.arsip});
+      if(ar.length) h+='<div class="ar-head"><h2>Arsip Ep '+EP[e].no+'</h2><p>Bagian obrolan di luar klip utama: pertanyaan peserta, topik di luar bidang pembicara, dan cerita pengalaman pribadi.</p></div>'+grid(ar);
     });
     app.innerHTML=h; document.title=(r.f==="qa"?"Tanya jawab - ":"")+"Averroes Video"; return;
   }
