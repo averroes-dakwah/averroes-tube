@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Averroes Video</title>
-<meta name="description" content="Perpustakaan klip Ngulik AI Agent, Grand Opening Averroes, 28 November 2026.">
+<meta name="description" content="Perpustakaan klip acara Averroes: Ngulik AI Agent (28 Nov 2026) dan Podcast Spesial Ustadz, Bos Kopi &amp; Kreator Ngobrolin AI?! (6 Des 2026).">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111'/%3E%3Ctext x='15' y='23' font-family='Arial Black,Arial' font-weight='900' font-size='20' text-anchor='middle' fill='%23fff'%3EA%3C/text%3E%3Ccircle cx='24.5' cy='22' r='2.2' fill='%23E63B2E'/%3E%3C/svg%3E">
 <style>
 :root{
@@ -12,7 +12,7 @@
   --chip:rgba(0,0,0,.05); --chip-h:rgba(0,0,0,.1); --chip-on:#0f0f0f; --chip-on-fg:#fff;
   --hover:rgba(0,0,0,.05); --active:rgba(0,0,0,.1); --box:rgba(0,0,0,.05);
   --search-bg:#fff; --search-line:#ccc; --search-btn:#f8f8f8; --accent:#E63B2E; --focus:#1c62b9;
-  --header-h:56px; --side-w:240px; --mini-w:72px;
+  --header-h:56px; --ep1:#E63B2E; --ep2:#1F8F5A; --side-w:240px; --mini-w:72px;
 }
 :root[data-theme="dark"]{
   --bg:#0f0f0f; --fg:#f1f1f1; --fg2:#aaa; --line:rgba(255,255,255,.2);
@@ -96,6 +96,16 @@ body.watching.drawer .header .h-center,body.watching.drawer .header .h-right{dis
 .meta p{margin:0;color:var(--fg2);line-height:20px}
 .empty{padding:80px 24px;text-align:center;color:var(--fg2)} .empty b{display:block;color:var(--fg);font-size:20px;font-weight:500;margin-bottom:8px}
 .results{padding:8px 24px 0;color:var(--fg2)}
+.ep-band{display:flex;align-items:center;gap:16px;margin:20px 24px 4px;padding:16px 20px;border-radius:14px;background:var(--box);border-left:6px solid var(--ep,var(--accent))}
+.ep-band .no{flex:none;width:52px;height:52px;border-radius:12px;background:var(--ep,var(--accent));color:#fff;display:grid;place-items:center;align-content:center;font:900 12px/1.05 "Arial Narrow",Arial,sans-serif;text-align:center;letter-spacing:.3px}
+.ep-band .no b{display:block;font-size:22px}
+.ep-band h2{margin:0;font-size:20px;font-weight:700;line-height:26px}
+.ep-band p{margin:2px 0 0;color:var(--fg2)}
+.ep-band .more{margin-left:auto;flex:none}
+.ep-sep{border:0;border-top:1px solid var(--line);margin:8px 24px 0}
+.badge{position:absolute;left:8px;top:8px;z-index:1;background:rgba(0,0,0,.78);color:#fff;font-size:11px;font-weight:700;letter-spacing:.6px;padding:2px 6px;border-radius:4px}
+.arsip-note{margin:12px 24px 0;padding:10px 14px;border-radius:10px;background:var(--box);color:var(--fg2);line-height:20px}
+.s-item .ep-dot{width:24px;height:24px;border-radius:6px;color:#fff;display:grid;place-items:center;font:900 11px Arial,sans-serif;flex:none}
 
 /* watch */
 .watch{display:grid;grid-template-columns:minmax(0,1fr) 402px;gap:24px;max-width:1760px;margin:0 auto;padding:24px 24px 64px}
@@ -135,6 +145,7 @@ body.watching.drawer .header .h-center,body.watching.drawer .header .h-right{dis
 @media (max-width:1016px){ .watch{grid-template-columns:minmax(0,1fr)} }
 @media (max-width:792px){ .mini{display:none!important} main{margin-left:0!important} .h-center{margin:0 8px} }
 @media (max-width:656px){
+  .ep-band{margin:12px 12px 4px;padding:12px 14px;gap:12px} .ep-band h2{font-size:17px;line-height:22px} .ep-band .no{width:44px;height:44px} .ep-band .more{display:none} .ep-sep{margin:8px 12px 0} .arsip-note{margin:12px 12px 0}
   .header{padding:0 8px} .logo-sub{display:none}
   .h-center{flex:none;margin:0 0 0 auto} .search{display:none} .m-search-btn{display:grid}
   .pill.ig span{display:none} .pill.ig{width:40px;padding:0;justify-content:center;background:none} .pill.ig svg{margin:0}
@@ -189,9 +200,20 @@ var SPK={
   devin:{name:"Ust. Devin Halim Wijaya",role:"Kacamata ekonomi syariah",col:"#2FA36B",ini:"D"},
   andika:{name:"Andika Demas Riyandi",role:"Kacamata developer",col:"#2E5BE6",ini:"A"},
   dery:{name:"Dery M",role:"Kacamata builder",col:"#C99600",ini:"D"},
-  ade:{name:"Ade Setiawan",role:"Kacamata pegiat AI",col:"#F07A2B",ini:"A"}
+  ade:{name:"Ade Setiawan",role:"Kacamata pegiat AI",col:"#F07A2B",ini:"A"},
+  adni:{name:"Ust. Adni Kurniawan",role:"Ustadz",col:"#1F8F5A",ini:"A"},
+  fano:{name:"Arrafivano",role:"Bos kopi · Founder Kopi Tengah",col:"#D8492E",ini:"F"},
+  ogut:{name:"Aldio Ogut",role:"Kreator · @mudacumasekali",col:"#C99600",ini:"O"},
+  mod:{name:"Ust. Abdullah Yahya",role:"Moderator",col:"#5A68B8",ini:"A"},
+  penanya:{name:"Peserta",role:"Pertanyaan peserta",col:"#777",ini:"?"}
 };
-var ORDER=["fida","devin","andika","dery","ade"];
+/* episodes, newest first; each one is its own section on the home page */
+var EPS=["podcast","ngulik"];
+var EP={
+  podcast:{no:2,name:"Ustadz, Bos Kopi & Kreator Ngobrolin AI?!",kind:"Podcast Spesial",date:"Minggu, 6 Desember 2026",short:"6 Des 2026",col:"var(--ep2)",order:["adni","fano","ogut"],tag:"#PodcastAverroes"},
+  ngulik:{no:1,name:"Ngulik AI Agent",kind:"Grand Opening Averroes",date:"Sabtu, 28 November 2026",short:"28 Nov 2026",col:"var(--ep1)",order:["fida","devin","andika","dery","ade"],tag:"#NgulikAIAgent"}
+};
+function epOf(k){for(var i=0;i<EPS.length;i++)if(EP[EPS[i]].order.indexOf(k)>=0)return EPS[i];return ""}
 var CLIPS=window.CLIPS||[], app=document.getElementById("app"), side=document.getElementById("side"), q=document.getElementById("q");
 var LS={get:function(k,d){try{var v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 var seen=LS.get("av.seen",{}), autoplay=LS.get("av.auto",true);
@@ -201,8 +223,10 @@ function dur(s){var m=Math.floor(s/60),x=s%60;return m+":"+(x<10?"0":"")+x}
 function pad(n){return (n<10?"0":"")+n}
 function ava(k,cls){var s=SPK[k];return '<span class="ava '+(cls||"")+'" style="background:'+s.col+'" aria-hidden="true">'+s.ini+'</span>'}
 function has(c,k){return c.main===k||c.also.indexOf(k)>=0}
+function inEp(c,e){return (c.ep||"ngulik")===e}
+function pub(c){return !c.arsip}
 function href(c){return "#/tonton/"+pad(c.id)+"-"+c.slug}
-function thumb(c){var p=seen[c.id];return '<div class="thumb"><img src="t/'+pad(c.id)+'.jpg?'+c.ver+'" alt="" loading="lazy" width="640" height="360"><span class="dur">'+dur(c.dur)+'</span>'+(p?'<span class="seen"><i style="width:'+Math.round(p*100)+'%"></i></span>':'')+'</div>'}
+function thumb(c){var p=seen[c.id],e=EP[c.ep||"ngulik"];return '<div class="thumb">'+(c.arsip?'<span class="badge">ARSIP</span>':'<span class="badge" style="background:'+e.col+'">EP '+e.no+'</span>')+'<img src="t/'+pad(c.id)+'.jpg?'+c.ver+'" alt="" loading="lazy" width="640" height="360"><span class="dur">'+dur(c.dur)+'</span>'+(p?'<span class="seen"><i style="width:'+Math.round(p*100)+'%"></i></span>':'')+'</div>'}
 function toast(t){var el=document.getElementById("toast");el.textContent=t;el.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(function(){el.classList.remove("show")},2600)}
 
 /* theme */
@@ -217,47 +241,77 @@ function parse(){
   (parts[1]||"").split("&").forEach(function(kv){if(!kv)return;var i=kv.indexOf("=");qs[decodeURIComponent(kv.slice(0,i))]=decodeURIComponent(kv.slice(i+1).replace(/\+/g," "))});
   var m=path.match(/^tonton\/(\d+)/);
   if(m){var c=CLIPS.filter(function(x){return x.id===+m[1]})[0];if(c)return {page:"watch",clip:c,asli:qs.asli==="1"}}
-  return {page:"home",f:qs.f||"",q:qs.q||""};
+  var f=qs.f||"", ep=EP[qs.ep]?qs.ep:(SPK[f]?epOf(f):"");
+  if(f==="arsip"&&!ep) ep="podcast";
+  return {page:"home",f:f,q:qs.q||"",ep:ep};
 }
-function homeHash(f,query){var a=[];if(f)a.push("f="+encodeURIComponent(f));if(query)a.push("q="+encodeURIComponent(query));return "#/"+(a.length?"?"+a.join("&"):"")}
+function homeHash(f,query,ep){var a=[];if(ep)a.push("ep="+ep);if(f)a.push("f="+encodeURIComponent(f));if(query)a.push("q="+encodeURIComponent(query));return "#/"+(a.length?"?"+a.join("&"):"")}
 
 function renderSide(r){
   var f=r.page==="home"&&!r.q?r.f:null, h='';
   h+='<a class="s-item'+(f===""?" on":"")+'" href="#/"><svg viewBox="0 0 24 24"><path d="M4 21V10.08l8-6.96 8 6.96V21h-6v-6h-4v6H4z"/></svg><span class="t">Beranda</span></a>';
   h+='<a class="s-item'+(f==="qa"?" on":"")+'" href="#/?f=qa"><svg viewBox="0 0 24 24"><path d="M11 18h2v-2h-2v2zm1-16a10 10 0 100 20 10 10 0 000-20zm0 18a8 8 0 110-16 8 8 0 010 16zm0-14a4 4 0 00-4 4h2a2 2 0 114 0c0 2-3 1.75-3 5h2c0-2.25 3-2.5 3-5a4 4 0 00-4-4z"/></svg><span class="t">Tanya jawab</span></a>';
-  h+='<hr><h3>Pemateri</h3>';
-  ORDER.forEach(function(k){var n=CLIPS.filter(function(c){return has(c,k)}).length;
-    h+='<a class="s-item'+(f===k?" on":"")+'" href="#/?f='+k+'">'+ava(k)+'<span class="t">'+esc(SPK[k].name)+'</span><span class="n">'+n+'</span></a>'});
-  h+='<hr><div class="s-foot"><b>Ngulik AI Agent</b><br>Grand Opening Averroes<br>Sabtu, 28 November 2026<br><br>'+CLIPS.length+' klip · IG @averroes.dakwah</div>';
+  var cur=r.page==="home"&&!r.q?r.ep:"";
+  h+='<hr><h3>Episode</h3>';
+  EPS.forEach(function(e){var E=EP[e],n=CLIPS.filter(function(c){return inEp(c,e)&&pub(c)}).length;
+    h+='<a class="s-item'+(cur===e&&!f?" on":"")+'" href="'+homeHash("","",e)+'"><span class="ep-dot" style="background:'+E.col+'">'+E.no+'</span><span class="t">'+esc(E.kind)+'</span><span class="n">'+n+'</span></a>'});
+  EPS.forEach(function(e){var E=EP[e];
+    h+='<hr><h3>Pemateri Ep '+E.no+'</h3>';
+    E.order.forEach(function(k){var n=CLIPS.filter(function(c){return inEp(c,e)&&pub(c)&&has(c,k)}).length;
+      h+='<a class="s-item'+(f===k?" on":"")+'" href="'+homeHash(k,"",e)+'">'+ava(k)+'<span class="t">'+esc(SPK[k].name)+'</span><span class="n">'+n+'</span></a>'});
+    var na=CLIPS.filter(function(c){return inEp(c,e)&&c.arsip}).length;
+    if(na) h+='<a class="s-item'+(f==="arsip"&&cur===e?" on":"")+'" href="'+homeHash("arsip","",e)+'"><svg viewBox="0 0 24 24"><path d="M20 4H4v4h1v12h14V8h1V4zM5 5h14v2H5V5zm13 14H6V8h12v11zm-8-9h4v1h-4v-1z"/></svg><span class="t">Arsip Ep '+E.no+'</span><span class="n">'+na+'</span></a>';
+  });
+  h+='<hr><div class="s-foot">'+EPS.map(function(e){var E=EP[e];return '<b>Ep '+E.no+' · '+esc(E.name)+'</b><br>'+esc(E.kind)+', '+esc(E.date)}).join("<br><br>")+'<br><br>IG @averroes.dakwah</div>';
   side.innerHTML=h;
 }
 
+function card(c){var s=SPK[c.main],e=EP[c.ep||"ngulik"];
+  return '<a class="card" href="'+href(c)+'">'+thumb(c)+'<div class="meta">'+ava(c.main)+'<div><h3>'+esc(c.title)+'</h3><p>'+esc(s.name)+'</p><p>Ep '+e.no+' · '+esc(e.kind)+' · '+esc(e.short)+'</p></div></div></a>'}
+function band(e,more){var E=EP[e],n=CLIPS.filter(function(c){return inEp(c,e)&&pub(c)}).length;
+  return '<div class="ep-band" style="--ep:'+E.col+'"><span class="no">EP<b>'+E.no+'</b></span><div><h2>'+esc(E.name)+'</h2><p>'+esc(E.kind)+' · '+esc(E.date)+' · '+n+' klip</p></div>'+(more?'<a class="pill more" href="'+homeHash("","",e)+'">Lihat semua</a>':'')+'</div>'}
+function grid(list){var h='<div class="grid">';list.forEach(function(c){h+=card(c)});return h+'</div>'}
+function chip(on,href,label){return '<a role="tab" aria-selected="'+on+'" class="chip'+(on?" on":"")+'" href="'+href+'" style="display:inline-flex;align-items:center">'+esc(label)+'</a>'}
 function renderHome(r){
-  var list=CLIPS.slice(), label="";
+  var h='', list;
   if(r.q){
     var words=r.q.toLowerCase().split(/\s+/).filter(Boolean);
-    list=list.filter(function(c){var hay=(c.title+" "+c.desc+" "+SPK[c.main].name+" "+SPK[c.main].role+" "+c.also.map(function(k){return SPK[k].name}).join(" ")).toLowerCase();return words.every(function(w){return hay.indexOf(w)>=0})});
-    label=list.length+' hasil untuk "'+r.q+'"';
-  } else if(r.f==="qa") list=list.filter(function(c){return c.qa});
-  else if(SPK[r.f]) list=list.filter(function(c){return has(c,r.f)});
-  var chips=[["","Semua"]].concat(ORDER.map(function(k){return [k,SPK[k].name]})).concat([["qa","Tanya jawab"]]);
-  var h='<div class="chips" role="tablist" aria-label="Saring klip">';
-  chips.forEach(function(ch){h+='<a role="tab" aria-selected="'+(!r.q&&r.f===ch[0])+'" class="chip'+(!r.q&&r.f===ch[0]?" on":"")+'" href="'+homeHash(ch[0])+'" style="display:inline-flex;align-items:center">'+esc(ch[1])+'</a>'});
-  h+='</div>';
-  if(label) h+='<div class="results">'+esc(label)+'</div>';
-  if(!list.length) h+='<div class="empty"><b>Tidak ada hasil</b>Coba kata kunci lain, misalnya "fikih", "ebook", atau nama pemateri.</div>';
-  else{
-    h+='<div class="grid">';
-    list.forEach(function(c){var s=SPK[c.main];
-      h+='<a class="card" href="'+href(c)+'">'+thumb(c)+'<div class="meta">'+ava(c.main)+'<div><h3>'+esc(c.title)+'</h3><p>'+esc(s.name)+'</p><p>'+esc(s.role)+' · Ngulik AI Agent</p></div></div></a>'});
-    h+='</div>';
+    list=CLIPS.filter(function(c){var e=EP[c.ep||"ngulik"],hay=(c.title+" "+c.desc+" "+SPK[c.main].name+" "+SPK[c.main].role+" "+e.name+" "+e.kind+" "+(c.arsip?"arsip":"")+" "+c.also.map(function(k){return SPK[k].name}).join(" ")).toLowerCase();return words.every(function(w){return hay.indexOf(w)>=0})});
+    h+='<div class="results">'+esc(list.length+' hasil untuk "'+r.q+'"')+'</div>';
+    h+=list.length?grid(list):'<div class="empty"><b>Tidak ada hasil</b>Coba kata kunci lain, misalnya "fikih", "kopi", atau nama pemateri.</div>';
+    app.innerHTML=h; document.title=r.q+" - Averroes Video"; return;
   }
+  if(!r.ep){
+    /* beranda: one section per episode, newest first, separated by a band */
+    h+='<div class="chips" role="tablist" aria-label="Saring klip">'+chip(r.f==="","#/","Semua episode");
+    EPS.forEach(function(e){h+=chip(false,homeHash("","",e),"Ep "+EP[e].no+" · "+EP[e].kind)});
+    h+=chip(r.f==="qa",homeHash("qa"),"Tanya jawab")+'</div>';
+    var first=true;
+    EPS.forEach(function(e){
+      list=CLIPS.filter(function(c){return inEp(c,e)&&pub(c)&&(r.f!=="qa"||c.qa)});
+      if(!list.length) return;
+      if(!first) h+='<hr class="ep-sep">'; first=false;
+      h+=band(e,true)+grid(list);
+    });
+    app.innerHTML=h; document.title=(r.f==="qa"?"Tanya jawab - ":"")+"Averroes Video"; return;
+  }
+  var E=EP[r.ep];
+  list=CLIPS.filter(function(c){return inEp(c,r.ep)&&(r.f==="arsip"?c.arsip:pub(c))});
+  if(r.f==="qa") list=list.filter(function(c){return c.qa});
+  else if(SPK[r.f]) list=list.filter(function(c){return has(c,r.f)});
+  h+='<div class="chips" role="tablist" aria-label="Saring klip">'+chip(false,"#/","\u2190 Semua episode")+chip(r.f==="",homeHash("","",r.ep),"Semua Ep "+E.no);
+  E.order.forEach(function(k){h+=chip(r.f===k,homeHash(k,"",r.ep),SPK[k].name)});
+  h+=chip(r.f==="qa",homeHash("qa","",r.ep),"Tanya jawab");
+  if(CLIPS.some(function(c){return inEp(c,r.ep)&&c.arsip})) h+=chip(r.f==="arsip",homeHash("arsip","",r.ep),"Arsip");
+  h+='</div>'+band(r.ep,false);
+  if(r.f==="arsip") h+='<div class="arsip-note">Arsip: bagian obrolan yang tidak masuk klip utama, misalnya pertanyaan peserta, topik di luar bidang pembicara, dan cerita pengalaman pribadi. Disimpan untuk dokumentasi.</div>';
+  h+=list.length?grid(list):'<div class="empty"><b>Belum ada klip</b></div>';
   app.innerHTML=h;
-  document.title=(r.q?r.q+" - ":SPK[r.f]?SPK[r.f].name+" - ":"")+"Averroes Video";
+  document.title=(SPK[r.f]?SPK[r.f].name+" - ":r.f==="arsip"?"Arsip - ":"")+"Ep "+E.no+" · "+E.kind+" - Averroes Video";
 }
 
 function nextList(c){
-  var rest=CLIPS.filter(function(x){return x.id!==c.id});
+  var rest=CLIPS.filter(function(x){return x.id!==c.id&&inEp(x,c.ep||"ngulik")&&!!x.arsip===!!c.arsip});
   var same=rest.filter(function(x){return x.main===c.main}), other=rest.filter(function(x){return x.main!==c.main});
   var after=function(a){return a.filter(function(x){return x.id>c.id}).concat(a.filter(function(x){return x.id<c.id}))};
   return after(same).concat(after(other));
@@ -272,7 +326,8 @@ function renderWatch(r){
   h+='<div class="acts"><button class="pill" id="share"><svg viewBox="0 0 24 24"><path d="M15 5.63L20.66 12 15 18.37V14h-1c-3.96 0-7.14 1-9.75 3.09C6.09 12.5 9.3 10.13 14.13 9.9L15 9.86V5.63M14 3v6C6.22 10.13 3.11 15.33 2 21c2.78-3.97 6.44-6 12-6v6l8-9-8-9z"/></svg>Bagikan</button>';
   if(c.alt) h+='<a class="pill" href="'+href(c)+(asli?'':'?asli=1')+'" title="Ganti versi video">'+(asli?'Versi papan tulis':'Versi asli')+'</a>';
   h+='<a class="pill" href="'+vsrc+'" download="averroes-'+pad(c.id)+'-'+c.slug+(asli?'-asli':'')+'.mp4"><svg viewBox="0 0 24 24"><path d="M17 18v1H6v-1h11zm-.5-6.6l-.7-.7-3.8 3.7V4h-1v10.4l-3.8-3.7-.7.7 5 5 5-5z"/></svg>Unduh</a></div></div>';
-  h+='<div class="desc"><b>28 Nov 2026 · '+dur(V.dur)+' · '+V.size.toLocaleString("id-ID")+' MB · '+(asli?'versi asli':'versi papan tulis')+'</b><p>'+esc(c.desc)+'</p><p>Pembicara: '+people.map(function(k){return esc(SPK[k].name)}).join(", ")+'.\nAcara: Ngulik AI Agent, Grand Opening Averroes.</p><div class="tags">#NgulikAIAgent #Averroes #'+esc(s.role.replace("Kacamata ","").replace(/\s+/g,""))+'</div></div>';
+  var E=EP[c.ep||"ngulik"];
+  h+='<div class="desc"><b>'+esc(E.short)+' · '+dur(V.dur)+' · '+V.size.toLocaleString("id-ID")+' MB'+(c.alt?' · '+(asli?'versi asli':'versi papan tulis'):'')+(c.arsip?' · arsip':'')+'</b><p>'+esc(c.desc)+'</p><p>Pembicara: '+people.map(function(k){return esc(SPK[k].name)}).join(", ")+'.\nAcara: Episode '+E.no+', '+esc(E.name)+' ('+esc(E.kind)+', '+esc(E.date)+').</p><div class="tags">'+E.tag+' #Averroes</div><p><a class="pill" style="margin-top:8px" href="'+homeHash("","",c.ep||"ngulik")+'">Semua klip Episode '+E.no+'</a></p></div>';
   h+='</div></div><aside class="w-side w-pad"><div class="next-h"><h2>Berikutnya</h2><label class="switch">Putar otomatis<input type="checkbox" id="auto"'+(autoplay?" checked":"")+'><i></i></label></div>';
   list.forEach(function(x){h+='<a class="row" href="'+href(x)+'">'+thumb(x)+'<div><h3>'+esc(x.title)+'</h3><p>'+esc(SPK[x.main].name)+'</p><p>'+esc(SPK[x.main].role)+'</p></div></a>'});
   h+='</aside></div>';

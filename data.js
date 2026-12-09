@@ -14,7 +14,8 @@ window.CLIPS=[
    "dur": 129,
    "size": 4.2,
    "ver": 1795869818
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 2,
@@ -33,7 +34,8 @@ window.CLIPS=[
    "dur": 137,
    "size": 6.1,
    "ver": 1795897334
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 3,
@@ -50,7 +52,8 @@ window.CLIPS=[
    "dur": 134,
    "size": 3.6,
    "ver": 1795869818
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 4,
@@ -67,7 +70,8 @@ window.CLIPS=[
    "dur": 113,
    "size": 4.1,
    "ver": 1795869818
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 5,
@@ -86,7 +90,8 @@ window.CLIPS=[
    "dur": 114,
    "size": 5.0,
    "ver": 1795869818
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 6,
@@ -103,7 +108,8 @@ window.CLIPS=[
    "dur": 76,
    "size": 2.3,
    "ver": 1795897334
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 7,
@@ -120,7 +126,8 @@ window.CLIPS=[
    "dur": 82,
    "size": 2.6,
    "ver": 1795869818
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 8,
@@ -139,7 +146,8 @@ window.CLIPS=[
    "dur": 129,
    "size": 4.2,
    "ver": 1795869818
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 9,
@@ -156,7 +164,8 @@ window.CLIPS=[
    "dur": 125,
    "size": 4.0,
    "ver": 1795897334
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 10,
@@ -173,7 +182,8 @@ window.CLIPS=[
    "dur": 133,
    "size": 4.4,
    "ver": 1795869818
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 11,
@@ -190,7 +200,8 @@ window.CLIPS=[
    "dur": 96,
    "size": 2.8,
    "ver": 1795887342
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 12,
@@ -207,7 +218,8 @@ window.CLIPS=[
    "dur": 68,
    "size": 1.9,
    "ver": 1795887342
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 13,
@@ -224,7 +236,8 @@ window.CLIPS=[
    "dur": 60,
    "size": 2.8,
    "ver": 1795887342
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 14,
@@ -241,7 +254,8 @@ window.CLIPS=[
    "dur": 48,
    "size": 1.2,
    "ver": 1795897334
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 15,
@@ -258,7 +272,8 @@ window.CLIPS=[
    "dur": 100,
    "size": 2.6,
    "ver": 1795897334
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 16,
@@ -277,7 +292,8 @@ window.CLIPS=[
    "dur": 107,
    "size": 3.3,
    "ver": 1795897334
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 17,
@@ -294,7 +310,8 @@ window.CLIPS=[
    "dur": 88,
    "size": 2.7,
    "ver": 1795887342
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 18,
@@ -311,7 +328,8 @@ window.CLIPS=[
    "dur": 91,
    "size": 4.4,
    "ver": 1795887342
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 19,
@@ -330,7 +348,8 @@ window.CLIPS=[
    "dur": 88,
    "size": 2.6,
    "ver": 1795897334
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 20,
@@ -347,7 +366,8 @@ window.CLIPS=[
    "dur": 65,
    "size": 1.8,
    "ver": 1795897334
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 21,
@@ -364,7 +384,8 @@ window.CLIPS=[
    "dur": 78,
    "size": 2.3,
    "ver": 1795897334
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 22,
@@ -381,7 +402,8 @@ window.CLIPS=[
    "dur": 62,
    "size": 1.9,
    "ver": 1795897334
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 23,
@@ -398,7 +420,8 @@ window.CLIPS=[
    "dur": 84,
    "size": 2.3,
    "ver": 1795897334
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 24,
@@ -415,7 +438,8 @@ window.CLIPS=[
    "dur": 97,
    "size": 2.7,
    "ver": 1795897334
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 25,
@@ -432,7 +456,8 @@ window.CLIPS=[
    "dur": 57,
    "size": 1.7,
    "ver": 1795897334
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 26,
@@ -449,7 +474,8 @@ window.CLIPS=[
    "dur": 71,
    "size": 2.2,
    "ver": 1795897334
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 27,
@@ -469,7 +495,8 @@ window.CLIPS=[
    "dur": 112,
    "size": 3.3,
    "ver": 1795897334
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 28,
@@ -486,7 +513,8 @@ window.CLIPS=[
    "dur": 51,
    "size": 1.4,
    "ver": 1795902786
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 29,
@@ -503,7 +531,8 @@ window.CLIPS=[
    "dur": 29,
    "size": 0.8,
    "ver": 1795902786
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 30,
@@ -520,7 +549,8 @@ window.CLIPS=[
    "dur": 43,
    "size": 1.2,
    "ver": 1795902786
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 31,
@@ -537,7 +567,8 @@ window.CLIPS=[
    "dur": 57,
    "size": 1.5,
    "ver": 1796136490
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 32,
@@ -554,7 +585,8 @@ window.CLIPS=[
    "dur": 78,
    "size": 2.1,
    "ver": 1796136490
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 33,
@@ -571,7 +603,8 @@ window.CLIPS=[
    "dur": 38,
    "size": 1.2,
    "ver": 1796136490
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 34,
@@ -588,7 +621,8 @@ window.CLIPS=[
    "dur": 65,
    "size": 1.9,
    "ver": 1796136490
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 35,
@@ -605,7 +639,8 @@ window.CLIPS=[
    "dur": 45,
    "size": 1.3,
    "ver": 1796136490
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 36,
@@ -622,7 +657,8 @@ window.CLIPS=[
    "dur": 47,
    "size": 1.4,
    "ver": 1796136490
-  }
+  },
+  "ep": "ngulik"
  },
  {
   "id": 37,
@@ -639,6 +675,650 @@ window.CLIPS=[
    "dur": 36,
    "size": 1.0,
    "ver": 1796136490
-  }
+  },
+  "ep": "ngulik"
+ },
+ {
+  "id": 101,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "ai-seperti-pisau",
+  "title": "AI itu halal atau haram? Ini jawabannya",
+  "main": "adni",
+  "also": [],
+  "dur": 35,
+  "qa": false,
+  "desc": "Bagaimana Islam memandang AI? Ust. Adni menjelaskan kaidah al-wasail lahu ahkamul maqashid: sarana mengikuti hukum tujuannya, seperti pisau di dapur.",
+  "size": 1.7,
+  "ver": 1796826244
+ },
+ {
+  "id": 102,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "satu-editor-sepuluh-video",
+  "title": "Dulu 1 editor pegang 2 video. Sekarang 10",
+  "main": "ogut",
+  "also": [],
+  "dur": 92,
+  "qa": false,
+  "desc": "Dulu satu editor memegang satu-dua video, sekarang sepuluh. Aldio Ogut menjelaskan kenapa tugas manusia bergeser dari mengerjakan ke memilih hasil kerja AI.",
+  "size": 3.1,
+  "ver": 1796826304
+ },
+ {
+  "id": 103,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "konten-ai-slop",
+  "title": "Konten tanpa wajah buatan AI akan tenggelam",
+  "main": "ogut",
+  "also": [],
+  "dur": 37,
+  "qa": false,
+  "desc": "Konten tanpa wajah yang dibuat AI makin membanjir. Menurut Aldio Ogut, yang bertahan adalah yang punya karakter, bukan sekadar membagikan informasi.",
+  "size": 1.2,
+  "ver": 1796826324
+ },
+ {
+  "id": 104,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "tahu-saja-tidak-cukup",
+  "title": "Konten \"3 hal yang membatalkan wudhu\" tidak akan cukup lagi",
+  "main": "ogut",
+  "also": [],
+  "dur": 43,
+  "qa": false,
+  "desc": "Pengetahuan sudah jadi komoditas. Aldio Ogut menyentil konten dakwah yang hanya menyampaikan informasi, dan menjelaskan apa yang kini berharga: perspektif dan personality.",
+  "size": 1.5,
+  "ver": 1796825574
+ },
+ {
+  "id": 105,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "tim-inti-cuma-dua",
+  "title": "Bisnis kopi saya, tim intinya cuma 2 orang",
+  "main": "fano",
+  "also": [],
+  "dur": 67,
+  "qa": false,
+  "desc": "Arrafivano bercerita tim inti bisnis kopinya hanya dua orang. AI membantu banyak, tapi hanya bila kita sudah kompeten di bidangnya.",
+  "size": 3.2,
+  "ver": 1796826368
+ },
+ {
+  "id": 106,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "ide-tidak-pakai-ai",
+  "title": "Ide konten? Saya tidak pernah pakai AI",
+  "main": "fano",
+  "also": [],
+  "dur": 27,
+  "qa": false,
+  "desc": "Bagian mana dari konten yang boleh diserahkan ke AI? Untuk Arrafivano: ide dari diri sendiri, caption dan pembukuan boleh dibantu AI.",
+  "size": 1.4,
+  "ver": 1796826384
+ },
+ {
+  "id": 107,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "perspektif-itu-apa",
+  "title": "Apa bedanya informasi dan perspektif?",
+  "main": "ogut",
+  "also": [],
+  "dur": 62,
+  "qa": false,
+  "desc": "Apa bedanya informasi dan perspektif? Aldio Ogut menjelaskan bahwa perspektif lahir dari pengalaman, bukan dari tontonan.",
+  "size": 2.2,
+  "ver": 1796826414
+ },
+ {
+  "id": 108,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "mufti-dadakan",
+  "title": "Dengan AI, yang belum belajar pun bisa tampak seperti mufti",
+  "main": "adni",
+  "also": [],
+  "dur": 70,
+  "qa": false,
+  "desc": "Dengan AI, orang yang belum belajar pun bisa tampak seperti mufti. Ust. Adni mengingatkan bahaya ketika seseorang tidak sadar batas kemampuannya.",
+  "size": 3.8,
+  "ver": 1796825616
+ },
+ {
+  "id": 109,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "bukan-ahlinya",
+  "title": "Hadits ini terasa makin nyata di zaman AI",
+  "main": "adni",
+  "also": [],
+  "dur": 47,
+  "qa": false,
+  "desc": "Jika urusan diserahkan kepada yang bukan ahlinya, tunggulah kehancurannya. Ust. Adni mengaitkan hadits ini dengan demokratisasi pengetahuan di zaman AI.",
+  "size": 2.7,
+  "ver": 1796826444
+ },
+ {
+  "id": 110,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "deepfake",
+  "title": "Wajah Anda dipalsukan AI? Lakukan 2 hal ini",
+  "main": "ogut",
+  "also": [],
+  "dur": 87,
+  "qa": false,
+  "desc": "Bagaimana kalau wajah kita dipalsukan AI untuk menjatuhkan usaha? Aldio Ogut menyebut dua hal yang perlu dilakukan, dan alat yang kini membantu orang mengecek.",
+  "size": 2.8,
+  "ver": 1796826492
+ },
+ {
+  "id": 111,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "tidak-semua-di-ai-kan",
+  "title": "Rencana bisnis diserahkan ke AI? Tidak semua harus di-AI-kan",
+  "main": "fano",
+  "also": [
+   "mod",
+   "ogut"
+  ],
+  "dur": 83,
+  "qa": false,
+  "desc": "Seberapa jauh rencana bisnis bisa dipercayakan ke AI? Jawaban Arrafivano: cukup untuk menghitung, sisanya tetap usaha sendiri. Tidak semua harus di-AI-kan.",
+  "size": 4.1,
+  "ver": 1796826570
+ },
+ {
+  "id": 112,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "pilih-saham-pakai-ai",
+  "title": "Ustadz mencoba pilih saham syariah pakai AI. Hasilnya?",
+  "main": "adni",
+  "also": [],
+  "dur": 35,
+  "qa": false,
+  "desc": "Ust. Adni bercerita pengalamannya mencoba memilih saham syariah dengan bantuan AI, dan bagaimana hasilnya dibanding indeks. Ini cerita pengalaman pribadi, bukan ajakan.",
+  "size": 2.0,
+  "ver": 1796826598
+ },
+ {
+  "id": 113,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "level-1-sampai-3",
+  "title": "Ada 5 level orang memakai AI. Kebanyakan berhenti di level 1",
+  "main": "ogut",
+  "also": [],
+  "dur": 83,
+  "qa": false,
+  "desc": "Ada lima level orang memakai AI. Aldio Ogut menjelaskan level 1 sampai 3: dari sekadar chat, terhubung ke kalender dan spreadsheet, sampai asisten pribadi sendiri.",
+  "size": 4.0,
+  "ver": 1796826646
+ },
+ {
+  "id": 114,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "jualan-kopi-pantau-minyak",
+  "title": "Jualan kopi, kok harus pantau harga minyak dunia?",
+  "main": "ogut",
+  "also": [],
+  "dur": 74,
+  "qa": false,
+  "desc": "Jualan kopi, kok harus memantau harga minyak dunia? Aldio Ogut mencontohkan bagaimana AI yang terhubung ke data bisa memberi peringatan dini untuk usaha.",
+  "size": 3.6,
+  "ver": 1796825670
+ },
+ {
+  "id": 115,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "level-4-dan-5",
+  "title": "Level 4: cukup beri target, AI yang menyusun strateginya",
+  "main": "ogut",
+  "also": [],
+  "dur": 49,
+  "qa": false,
+  "desc": "Level 4 dan 5 memakai AI: cukup beri target, AI yang menyusun strategi dan minta persetujuan, lalu AI yang terus belajar sendiri.",
+  "size": 2.1,
+  "ver": 1796826670
+ },
+ {
+  "id": 116,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "takdir-dan-sebab",
+  "title": "Kalau rezeki sudah ditakdirkan, kenapa masih harus berusaha?",
+  "main": "adni",
+  "also": [],
+  "dur": 36,
+  "qa": false,
+  "desc": "Kalau rezeki sudah ditakdirkan, kenapa masih harus berusaha? Ust. Adni menjelaskan bahwa Allah menakdirkan hasil sekaligus sebabnya.",
+  "size": 1.9,
+  "ver": 1796826692
+ },
+ {
+  "id": 117,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "iman-produktif",
+  "title": "Iman yang benar itu aktif, bukan pasif",
+  "main": "adni",
+  "also": [],
+  "dur": 32,
+  "qa": false,
+  "desc": "Syariat menyuruh kita bekerja dan mencari sebab. Ust. Adni: keimanan yang benar itu aktif dan produktif, bukan pasif.",
+  "size": 1.8,
+  "ver": 1796826710
+ },
+ {
+  "id": 118,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "ancaman-atau-peluang",
+  "title": "AI itu ancaman atau peluang?",
+  "main": "ogut",
+  "also": [
+   "mod"
+  ],
+  "dur": 90,
+  "qa": false,
+  "desc": "AI itu ancaman atau peluang? Bagi Aldio Ogut, ancaman bagi yang skill-nya biasa saja, peluang bagi yang bisa berpikir strategis.",
+  "size": 3.4,
+  "ver": 1796826758
+ },
+ {
+  "id": 119,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "ide-bukan-dari-ai",
+  "title": "Saya pernah tanya AI: peluang bisnis apa yang bagus?",
+  "main": "fano",
+  "also": [],
+  "dur": 49,
+  "qa": false,
+  "desc": "Arrafivano pernah bertanya ke AI soal peluang bisnis. Jawabannya biasa saja: ide bisnis terbaiknya tidak datang dari AI.",
+  "size": 2.6,
+  "ver": 1796826788
+ },
+ {
+  "id": 120,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "ai-hitung-hpp-lewat-hp",
+  "title": "Satu chat dari HP: resep, HPP, analisis pesaing, langsung jadi PDF",
+  "main": "fano",
+  "also": [],
+  "dur": 95,
+  "qa": false,
+  "desc": "Satu pesan dari HP: resep, HPP, analisis pesaing, jadi PDF, lalu terkirim ke tim. Arrafivano memperlihatkan cara memakai AI untuk menyiapkan produk baru.",
+  "size": 5.1,
+  "ver": 1796826844
+ },
+ {
+  "id": 121,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "tim-inti-tidak-perlu-banyak",
+  "title": "Tanya AI \"peluang 2026 apa?\" Tidak akan dapat jawabannya",
+  "main": "fano",
+  "also": [],
+  "dur": 37,
+  "qa": false,
+  "desc": "Bertanya ke AI \"peluang 2026 apa?\" tidak akan memberi jawaban. Arrafivano: kalau pemimpinnya paham AI, tim inti tidak perlu banyak.",
+  "size": 1.9,
+  "ver": 1796826868
+ },
+ {
+  "id": 122,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "menanti-kelapangan-itu-ibadah",
+  "title": "Menunggu keadaan membaik? Penantian itu dihitung ibadah",
+  "main": "adni",
+  "also": [],
+  "dur": 40,
+  "qa": false,
+  "desc": "Untuk yang sedang menanti keadaan membaik: menurut sebagian ulama, menanti kelapangan dari Allah itu sendiri dihitung ibadah. Penjelasan Ust. Adni.",
+  "size": 1.9,
+  "ver": 1796825694
+ },
+ {
+  "id": 123,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "orang-baik-kena-musibah",
+  "title": "Kenapa orang sebaik itu ditimpa musibah seberat itu?",
+  "main": "adni",
+  "also": [],
+  "dur": 75,
+  "qa": false,
+  "desc": "Kenapa orang sebaik itu ditimpa musibah seberat itu? Ust. Adni menjelaskan bahwa ujian bisa menjadi jalan Allah mengangkat derajat hamba yang amalnya biasa saja.",
+  "size": 3.7,
+  "ver": 1796825740
+ },
+ {
+  "id": 124,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "jangan-janji-palsu",
+  "title": "\"Promo tinggal 15 menit.\" Di-refresh, waktunya mulai lagi",
+  "main": "ogut",
+  "also": [],
+  "dur": 91,
+  "qa": false,
+  "desc": "Cara mencari uang dari konten tanpa kehilangan integritas: jangan janji yang tak bisa ditepati, jangan menipu, dan kalau salah, minta maaf.",
+  "size": 3.4,
+  "ver": 1796826914
+ },
+ {
+  "id": 125,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "tiga-golongan-pertama",
+  "title": "3 golongan pertama yang masuk neraka justru ahli kebaikan",
+  "main": "adni",
+  "also": [],
+  "dur": 74,
+  "qa": false,
+  "desc": "Tiga golongan pertama yang masuk neraka justru ahli kebaikan: mujahid, ulama atau qari, dan dermawan. Sebabnya karena tidak ikhlas. Penjelasan Ust. Adni.",
+  "size": 4.7,
+  "ver": 1796825790
+ },
+ {
+  "id": 126,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "cepat-kaya-cepat-miskin",
+  "title": "Cara cepat kaya itu sama dengan cara cepat miskin",
+  "main": "adni",
+  "also": [],
+  "dur": 34,
+  "qa": false,
+  "desc": "Cara cepat kaya itu sama dengan cara cepat miskin. Ust. Adni mengingatkan soal risiko sebelum berinvestasi.",
+  "size": 2.0,
+  "ver": 1796825814
+ },
+ {
+  "id": 127,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "skill-komunikasi",
+  "title": "Satu skill yang tidak bisa dibantu AI",
+  "main": "fano",
+  "also": [],
+  "dur": 32,
+  "qa": false,
+  "desc": "Satu skill yang tidak bisa dibantu AI menurut Arrafivano: komunikasi, baik di depan kamera maupun lewat tulisan.",
+  "size": 1.7,
+  "ver": 1796826934
+ },
+ {
+  "id": 128,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "sepeda-bekas-6-juta",
+  "title": "Modal sepeda bekas 6 juta, videonya ditonton 16 juta kali",
+  "main": "fano",
+  "also": [],
+  "dur": 107,
+  "qa": true,
+  "desc": "Cerita awal Sekian Kopi: modal sepeda bekas 6 juta, satu video yang ditonton 16 juta kali tanpa iklan, dan tim yang saat itu baru dua orang.",
+  "size": 5.3,
+  "ver": 1796825886
+ },
+ {
+  "id": 129,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "pembuka-konten",
+  "title": "Video dibuka dengan perkenalan diri? Penontonnya cuma 100 orang",
+  "main": "fano",
+  "also": [],
+  "dur": 23,
+  "qa": true,
+  "desc": "Kalau video dibuka dengan perkenalan diri, penontonnya mungkin cuma seratus orang. Arrafivano soal pentingnya detik pertama.",
+  "size": 1.3,
+  "ver": 1796826948
+ },
+ {
+  "id": 130,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "racik-kopi-bareng-ai",
+  "title": "Minta resep ke AI? Bisa, tapi tidak terpakai",
+  "main": "fano",
+  "also": [],
+  "dur": 43,
+  "qa": true,
+  "desc": "Minta resep ke AI? Bisa, tapi tidak terpakai. Arrafivano menunjukkan cara memakai AI sebagai teman mengulik rasa.",
+  "size": 2.4,
+  "ver": 1796826976
+ },
+ {
+  "id": 131,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "cara-atasi-ai-halu",
+  "title": "AI kadang mengarang jawaban. Begini cara mengatasinya",
+  "main": "adni",
+  "also": [],
+  "dur": 35,
+  "qa": true,
+  "desc": "AI kadang mengarang jawaban. Ust. Adni mewajibkan AI menyertakan rujukan, lalu memeriksanya sendiri lewat Maktabah Syamilah.",
+  "size": 1.9,
+  "ver": 1796827000
+ },
+ {
+  "id": 132,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "siapa-menanggung-dosa",
+  "title": "AI keliru, kita sebarkan. Siapa yang menanggung dosanya?",
+  "main": "adni",
+  "also": [],
+  "dur": 63,
+  "qa": true,
+  "desc": "Jawaban AI keliru lalu kita sebarkan, siapa yang menanggung? Ust. Adni: AI bukan mukallaf, tanggung jawabnya ada pada orang yang menyampaikan.",
+  "size": 3.5,
+  "ver": 1796825932
+ },
+ {
+  "id": 133,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "gabungkan-skill-dengan-ai",
+  "title": "Belajar AI sekarang, sebelum terpaksa",
+  "main": "fano",
+  "also": [],
+  "dur": 75,
+  "qa": false,
+  "desc": "Kuasai bidangmu, lalu gabungkan dengan AI mulai sekarang, sebelum terpaksa. Pesan penutup Arrafivano.",
+  "size": 4.1,
+  "ver": 1796827056
+ },
+ {
+  "id": 134,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "ngedit-sambil-main-padel",
+  "title": "Editor saya hampir tidak pernah membuka CapCut lagi",
+  "main": "ogut",
+  "also": [],
+  "dur": 73,
+  "qa": false,
+  "desc": "Yang tergantikan bukan manusia, tapi orang yang tidak bisa memakai AI. Aldio Ogut bercerita editornya yang hampir tidak lagi membuka CapCut.",
+  "size": 2.7,
+  "ver": 1796825974
+ },
+ {
+  "id": 135,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "iqra-dan-minat-baca",
+  "title": "Perintah pertama dalam Islam adalah membaca. Justru itu yang terabaikan",
+  "main": "adni",
+  "also": [],
+  "dur": 33,
+  "qa": false,
+  "desc": "Perintah pertama yang turun adalah membaca, justru itu yang paling terabaikan. Ust. Adni melihat AI sebagai alat bantu untuk membaca.",
+  "size": 1.8,
+  "ver": 1796827096
+ },
+ {
+  "id": 136,
+  "ep": "podcast",
+  "arsip": false,
+  "slug": "ai-bukan-mufti",
+  "title": "AI itu bukan mufti",
+  "main": "adni",
+  "also": [],
+  "dur": 31,
+  "qa": false,
+  "desc": "AI itu bukan mufti, tapi bisa mengantar separuh jalan: menanyakan pandangan lain dan pendapat kedua. Pesan penutup Ust. Adni.",
+  "size": 1.7,
+  "ver": 1796827140
+ },
+ {
+  "id": 141,
+  "ep": "podcast",
+  "arsip": true,
+  "slug": "arsy-isra-miraj-dan-sains",
+  "title": "Arsy, Isra' Mi'raj, dan sains: apa yang tidak bisa AI?",
+  "main": "ogut",
+  "also": [],
+  "dur": 149,
+  "qa": false,
+  "desc": "Arsip. Aldio Ogut mencontohkan beda informasi dan perspektif lewat Surat Al-Ikhlas, Arsy, dan Isra' Mi'raj. Ia sendiri mengingatkan bahwa ia bukan ustadz.",
+  "size": 6.5,
+  "ver": 1796827988
+ },
+ {
+  "id": 142,
+  "ep": "podcast",
+  "arsip": true,
+  "slug": "label-ai-instagram",
+  "title": "Konten pakai wajah AI wajib diberi label",
+  "main": "ogut",
+  "also": [
+   "adni"
+  ],
+  "dur": 90,
+  "qa": false,
+  "desc": "Arsip. Aturan label AI di Instagram, dan obrolan Ust. Adni dengan Aldio Ogut soal mengedit foto dengan AI.",
+  "size": 3.7,
+  "ver": 1796828050
+ },
+ {
+  "id": 143,
+  "ep": "podcast",
+  "arsip": true,
+  "slug": "agama-itu-eskapisme",
+  "title": "Agama sebagai pelarian, dalam arti positif",
+  "main": "adni",
+  "also": [],
+  "dur": 42,
+  "qa": false,
+  "desc": "Arsip. Ust. Adni: agama sebagai jalan pelarian dalam arti positif, supaya orang tidak tambah stres di tengah kondisi sulit.",
+  "size": 2.2,
+  "ver": 1796828076
+ },
+ {
+  "id": 144,
+  "ep": "podcast",
+  "arsip": true,
+  "slug": "portofolio-dan-kripto",
+  "title": "Isi portofolio seorang ustadz: kripto, saham, pasar uang",
+  "main": "adni",
+  "also": [],
+  "dur": 101,
+  "qa": false,
+  "desc": "Arsip. Ust. Adni bercerita isi portofolionya: kripto sedikit, saham, dan paling besar di reksadana pasar uang syariah. Pengalaman pribadi, bukan ajakan.",
+  "size": 5.6,
+  "ver": 1796828136
+ },
+ {
+  "id": 145,
+  "ep": "podcast",
+  "arsip": true,
+  "slug": "saran-kripto-untuk-penanya",
+  "title": "Portofolio turun 50%? Saran untuk peserta",
+  "main": "ogut",
+  "also": [
+   "fano"
+  ],
+  "dur": 279,
+  "qa": false,
+  "desc": "Arsip. Saran Aldio Ogut untuk peserta yang portofolionya turun: memakai AI untuk analisis on-chain, menulis, dan membuat newsletter.",
+  "size": 9.9,
+  "ver": 1796828304
+ },
+ {
+  "id": 146,
+  "ep": "podcast",
+  "arsip": true,
+  "slug": "riset-hadits-pakai-ai",
+  "title": "Riset makalah keislaman pakai AI",
+  "main": "ogut",
+  "also": [],
+  "dur": 77,
+  "qa": false,
+  "desc": "Arsip. Aldio Ogut mencontohkan riset makalah keislaman dengan bantuan beberapa model AI.",
+  "size": 2.9,
+  "ver": 1796828348
+ },
+ {
+  "id": 147,
+  "ep": "podcast",
+  "arsip": true,
+  "slug": "pertanyaan-dery",
+  "title": "Portofolio turun 50%, usaha kopi gagal. Bagaimana tetap relevan?",
+  "main": "penanya",
+  "also": [
+   "penanya"
+  ],
+  "dur": 97,
+  "qa": true,
+  "desc": "Arsip. Pertanyaan peserta: portofolio turun 50% dan usaha kopi gagal, bagaimana tetap relevan di era AI?",
+  "size": 6.9,
+  "ver": 1796828400
+ },
+ {
+  "id": 148,
+  "ep": "podcast",
+  "arsip": true,
+  "slug": "pertanyaan-jidan",
+  "title": "Bagaimana awal mula Sekian Kopi?",
+  "main": "penanya",
+  "also": [
+   "penanya"
+  ],
+  "dur": 55,
+  "qa": true,
+  "desc": "Arsip. Pertanyaan peserta untuk Arrafivano: bagaimana awal mula Sekian Kopi? Jawabannya ada di klip \"Modal sepeda bekas 6 juta\".",
+  "size": 3.5,
+  "ver": 1796828438
+ },
+ {
+  "id": 149,
+  "ep": "podcast",
+  "arsip": true,
+  "slug": "titipan-soal-hukum-ai",
+  "title": "AI dilatih pakai karya orang lain. Siapa yang menanggung dosanya?",
+  "main": "mod",
+  "also": [],
+  "dur": 62,
+  "qa": true,
+  "desc": "Arsip. Titipan soal untuk Ust. Adni: hukum AI yang dilatih dengan karya orang lain. Jawabannya ada di dua klip Ust. Adni tentang rujukan dan tanggung jawab.",
+  "size": 2.4,
+  "ver": 1796828594
  }
 ];
