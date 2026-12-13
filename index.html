@@ -12,7 +12,7 @@
   --chip:rgba(0,0,0,.05); --chip-h:rgba(0,0,0,.1); --chip-on:#0f0f0f; --chip-on-fg:#fff;
   --hover:rgba(0,0,0,.05); --active:rgba(0,0,0,.1); --box:rgba(0,0,0,.05);
   --search-bg:#fff; --search-line:#ccc; --search-btn:#f8f8f8; --accent:#E63B2E; --focus:#1c62b9;
-  --header-h:56px; --ep1:#E63B2E; --ep2:#1F8F5A; --side-w:240px; --mini-w:72px;
+  --header-h:56px; --ep1:#E63B2E; --ep2:#1F8F5A; --ep3:#2E5BE6; --side-w:240px; --mini-w:72px;
 }
 :root[data-theme="dark"]{
   --bg:#0f0f0f; --fg:#f1f1f1; --fg2:#aaa; --line:rgba(255,255,255,.2);
@@ -208,11 +208,16 @@ var SPK={
   fano:{name:"Arrafivano",role:"Bos kopi · Founder Kopi Tengah",col:"#D8492E",ini:"F"},
   ogut:{name:"Aldio Ogut",role:"Kreator · @mudacumasekali",col:"#C99600",ini:"O"},
   mod:{name:"Ust. Abdullah Yahya",role:"Moderator",col:"#5A68B8",ini:"A"},
+  wisnu:{name:"Pak Wisnu",role:"Umur 50+, pakai AI agent",col:"#1F8F5A",ini:"W"},
+  sam:{name:"Sam",role:"Praktisi AI agent",col:"#4A57A8",ini:"S"},
+  ferdian:{name:"Ust. Ferdian, B.A.",role:"Ustadz & praktisi AI",col:"#D8492E",ini:"F"},
+  dery3:{name:"Dery M, S.T.",role:"Builder AI agent · moderator",col:"#C99600",ini:"D"},
   penanya:{name:"Peserta",role:"Pertanyaan peserta",col:"#777",ini:"?"}
 };
 /* episodes, newest first; each one is its own section on the home page */
-var EPS=["podcast","ngulik"];
+var EPS=["ep3","podcast","ngulik"];
 var EP={
+  ep3:{no:3,name:"Umur 50 Bisa Pakai AI Agent. Kamu Kapan?!",kind:"Podcast Averroes",date:"Minggu, 13 Desember 2026",short:"13 Des 2026",col:"var(--ep3)",order:["wisnu","sam","ferdian","dery3"],tag:"#PodcastAverroes"},
   podcast:{no:2,name:"Ustadz, Bos Kopi & Kreator Ngobrolin AI?!",kind:"Podcast Spesial",date:"Minggu, 6 Desember 2026",short:"6 Des 2026",col:"var(--ep2)",order:["adni","fano","ogut"],tag:"#PodcastAverroes"},
   ngulik:{no:1,name:"Ngulik AI Agent",kind:"Grand Opening Averroes",date:"Sabtu, 28 November 2026",short:"28 Nov 2026",col:"var(--ep1)",order:["fida","devin","andika","dery","ade"],tag:"#NgulikAIAgent"}
 };
