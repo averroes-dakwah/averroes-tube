@@ -194,7 +194,7 @@ body.watching.drawer .header .h-center,body.watching.drawer .header .h-right{dis
 <div class="scrim" id="scrim"></div>
 <main id="app"></main>
 <div class="toast" id="toast" role="status"></div>
-<script src="data.js?v=20261219"></script>
+<script src="data.js?v=20261219b"></script>
 <script>
 (function(){
 "use strict";
@@ -288,8 +288,10 @@ function chip(on,href,label){return '<a role="tab" aria-selected="'+on+'" class=
 function renderHome(r){
   var h='', list;
   if(r.q){
-    var words=r.q.toLowerCase().split(/\s+/).filter(Boolean);
-    list=CLIPS.filter(function(c){var e=EP[c.ep||"ngulik"],hay=(c.title+" "+c.desc+" "+SPK[c.main].name+" "+SPK[c.main].role+" "+e.name+" "+e.kind+" "+(c.arsip?"arsip":"")+" "+c.also.map(function(k){return SPK[k].name}).join(" ")).toLowerCase();return words.every(function(w){return hay.indexOf(w)>=0})});
+    /* fold case, diacritics and apostrophes so "kausar" finds "Al-Kauṡar" and "maun" finds "Al-Mā‘ūn" */
+    var fold=function(s){s=s.toLowerCase();return (s.normalize?s.normalize("NFD"):s).replace(/[̀-ͯ'‘’]/g,"")};
+    var words=fold(r.q).split(/\s+/).filter(Boolean);
+    list=CLIPS.filter(function(c){var e=EP[c.ep||"ngulik"],hay=(c.title+" "+c.desc+" "+SPK[c.main].name+" "+SPK[c.main].role+" "+e.name+" "+e.kind+" "+(c.arsip?"arsip":"")+" "+c.also.map(function(k){return SPK[k].name}).join(" "));hay=fold(hay);return words.every(function(w){return hay.indexOf(w)>=0})});
     h+='<div class="results">'+esc(list.length+' hasil untuk "'+r.q+'"')+'</div>';
     h+=list.length?grid(list):'<div class="empty"><b>Tidak ada hasil</b>Coba kata kunci lain, misalnya "fikih", "kopi", atau nama pemateri.</div>';
     app.innerHTML=h; document.title=r.q+" - Averroes Video"; return;

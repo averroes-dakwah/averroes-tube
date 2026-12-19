@@ -88,7 +88,7 @@ window.CLIPS=[
   "ver": 1795962980,
   "alt": {
    "dur": 114,
-   "size": 5.0,
+   "size": 5,
    "ver": 1795869818
   },
   "ep": "ngulik"
@@ -162,7 +162,7 @@ window.CLIPS=[
   "ver": 1795968236,
   "alt": {
    "dur": 125,
-   "size": 4.0,
+   "size": 4,
    "ver": 1795897334
   },
   "ep": "ngulik"
@@ -286,7 +286,7 @@ window.CLIPS=[
   "dur": 90,
   "qa": false,
   "desc": "Contoh nyata dari Andika: AI dipasang di sistem internal travel umrah, sehingga pimpinan yang berada di Saudi cukup bertanya ke AI untuk data jamaah.",
-  "size": 4.0,
+  "size": 4,
   "ver": 1795983902,
   "alt": {
    "dur": 107,
@@ -432,7 +432,7 @@ window.CLIPS=[
   "dur": 76,
   "qa": false,
   "desc": "Dalam ijtihad, yang dinilai adalah proses dan kerangka berpikirnya, bukan sekadar hasil. Ust. Fida' menjelaskan kenapa kerangka itu tidak bisa diserahkan ke AI.",
-  "size": 3.0,
+  "size": 3,
   "ver": 1796054192,
   "alt": {
    "dur": 97,
@@ -673,7 +673,7 @@ window.CLIPS=[
   "ver": 1796143796,
   "alt": {
    "dur": 36,
-   "size": 1.0,
+   "size": 1,
    "ver": 1796136490
   },
   "ep": "ngulik"
@@ -846,7 +846,7 @@ window.CLIPS=[
   "dur": 35,
   "qa": false,
   "desc": "Ust. Adni bercerita pengalamannya mencoba memilih saham syariah dengan bantuan AI, dan bagaimana hasilnya dibanding indeks. Ini cerita pengalaman pribadi, bukan ajakan.",
-  "size": 2.0,
+  "size": 2,
   "ver": 1796826598
  },
  {
@@ -860,7 +860,7 @@ window.CLIPS=[
   "dur": 83,
   "qa": false,
   "desc": "Ada lima level orang memakai AI. Aldio Ogut menjelaskan level 1 sampai 3: dari sekadar chat, terhubung ke kalender dan spreadsheet, sampai asisten pribadi sendiri.",
-  "size": 4.0,
+  "size": 4,
   "ver": 1796826646
  },
  {
@@ -1044,7 +1044,7 @@ window.CLIPS=[
   "dur": 34,
   "qa": false,
   "desc": "Cara cepat kaya itu sama dengan cara cepat miskin. Ust. Adni mengingatkan soal risiko sebelum berinvestasi.",
-  "size": 2.0,
+  "size": 2,
   "ver": 1796825814
  },
  {
@@ -1388,7 +1388,7 @@ window.CLIPS=[
   "dur": 27,
   "qa": false,
   "desc": "Jawaban AI tidak selalu benar. Pak Wisnu selalu memeriksa ulang, termasuk membandingkannya dengan empat atau lima AI lain.",
-  "size": 1.0,
+  "size": 1,
   "ver": 1797164984
  },
  {
@@ -1584,7 +1584,7 @@ window.CLIPS=[
   "dur": 24,
   "qa": false,
   "desc": "Perusahaan besar punya waktu yang sama, 24 jam. Ust. Ferdian bercerita tentang rapat yang cukup 30 menit sambil berdiri.",
-  "size": 1.0,
+  "size": 1,
   "ver": 1797165366
  },
  {
@@ -1598,7 +1598,7 @@ window.CLIPS=[
   "dur": 28,
   "qa": false,
   "desc": "Ust. Ferdian paling malas merekap berjam-jam. Tujuannya: guru kembali menjadi pendidik, bukan pengurus data.",
-  "size": 1.0,
+  "size": 1,
   "ver": 1797165384
  },
  {
@@ -1612,7 +1612,7 @@ window.CLIPS=[
   "dur": 101,
   "qa": false,
   "desc": "Di pondoknya ada sekitar 90 sesi mengajar sehari. Rekap kehadiran guru yang dulu memakan dua hari begadang tiga orang, kini tinggal salin dan kirim.",
-  "size": 4.0,
+  "size": 4,
   "ver": 1797165452
  },
  {
@@ -1822,7 +1822,7 @@ window.CLIPS=[
   "dur": 21,
   "qa": false,
   "desc": "Dulu harus bertemu orang yang mau mengajari. Sekarang, kata Dery, cukup pertanyaan yang tepat dan AI.",
-  "size": 1.0,
+  "size": 1,
   "ver": 1797165930
  },
  {
@@ -1852,34 +1852,34 @@ window.CLIPS=[
   "desc": "Tanggapan Dery untuk Pak Wisnu: jangan berhenti di level tanya-jawab, AI sudah bisa diajak brainstorming dan diberi tugas.",
   "size": 1.1,
   "ver": 1797165972
- },
+ },
  {
   "id": 239,
   "ep": "kolam",
   "arsip": false,
   "slug": "al-fatihah",
-  "title": "Al-Fatihah: murotal anak, teks, dan terjemahan",
+  "title": "Al-Fātiḥah: murotal anak, teks, dan terjemahan",
   "main": "kodok",
   "also": [],
   "dur": 97,
   "qa": false,
-  "desc": "Surah Al-Fatihah (1) dalam animasi kertas Kodok Studio. Lima adegan kolam, dari hari pertama Ade sampai hari ini. Dilengkapi teks Arab rasm Utsmani dan terjemahan bahasa Indonesia. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "desc": "Surah Al-Fātiḥah (Pembuka), surah ke-1, dalam animasi kertas Kodok Studio. Lima adegan kolam, dari hari pertama Ade sampai hari ini. Dilengkapi teks Arab rasm Utsmani dan terjemahan Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 6.9,
-  "ver": 1797642566
+  "ver": 1797644920
  },
  {
   "id": 240,
   "ep": "kolam",
   "arsip": false,
   "slug": "an-nas",
-  "title": "An-Nas: berlindung dari bisikan",
+  "title": "An-Nās: berlindung dari bisikan",
   "main": "kodok",
   "also": [],
   "dur": 73,
   "qa": false,
-  "desc": "Surah An-Nas (114) dalam animasi kertas Kodok Studio. Empat adegan malam di kolam: bisikan gelap datang, lalu pergi. Dilengkapi teks Arab rasm Utsmani dan terjemahan bahasa Indonesia. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "desc": "Surah An-Nās (Manusia), surah ke-114, dalam animasi kertas Kodok Studio. Empat adegan malam di kolam: bisikan gelap datang, lalu pergi. Dilengkapi teks Arab rasm Utsmani dan terjemahan Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 6.8,
-  "ver": 1797642604
+  "ver": 1797644934
  },
  {
   "id": 241,
@@ -1891,23 +1891,23 @@ window.CLIPS=[
   "also": [],
   "dur": 67,
   "qa": false,
-  "desc": "Surah Al-Falaq (113) dalam animasi kertas Kodok Studio. Lima adegan dari gelap malam sampai fajar menyingsing. Dilengkapi teks Arab rasm Utsmani dan terjemahan bahasa Indonesia. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "desc": "Surah Al-Falaq (Fajar), surah ke-113, dalam animasi kertas Kodok Studio. Lima adegan dari gelap malam sampai fajar menyingsing. Dilengkapi teks Arab rasm Utsmani dan terjemahan Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 5.8,
-  "ver": 1797642652
+  "ver": 1797643706
  },
  {
   "id": 242,
   "ep": "kolam",
   "arsip": false,
   "slug": "al-ikhlas",
-  "title": "Al-Ikhlas: Allah Maha Esa",
+  "title": "Al-Ikhlāṣ: Allah Maha Esa",
   "main": "kodok",
   "also": [],
   "dur": 44,
   "qa": false,
-  "desc": "Surah Al-Ikhlas (112) dalam animasi kertas Kodok Studio. Empat adegan tenang di kolam pada malam hari. Allah tidak digambar. Dilengkapi teks Arab rasm Utsmani dan terjemahan bahasa Indonesia. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "desc": "Surah Al-Ikhlāṣ (Ikhlas), surah ke-112, dalam animasi kertas Kodok Studio. Empat adegan tenang di kolam pada malam hari. Allah tidak digambar. Dilengkapi teks Arab rasm Utsmani dan terjemahan Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 3.4,
-  "ver": 1797642480
+  "ver": 1797643706
  },
  {
   "id": 243,
@@ -1919,65 +1919,65 @@ window.CLIPS=[
   "also": [],
   "dur": 78,
   "qa": false,
-  "desc": "Surah Al-Lahab (111) dalam animasi kertas Kodok Studio. Lima adegan senja berupa perumpamaan, tanpa menggambar tokoh dalam surat. Dilengkapi teks Arab rasm Utsmani dan terjemahan bahasa Indonesia. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "desc": "Surah Al-Lahab (Gejolak Api), surah ke-111, dalam animasi kertas Kodok Studio. Lima adegan senja berupa perumpamaan, tanpa menggambar tokoh dalam surat. Dilengkapi teks Arab rasm Utsmani dan terjemahan Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 6,
-  "ver": 1797643274
+  "ver": 1797643706
  },
  {
   "id": 244,
   "ep": "kolam",
   "arsip": false,
   "slug": "an-nasr",
-  "title": "An-Nasr: pertolongan dan kemenangan",
+  "title": "An-Naṣr: pertolongan dan kemenangan",
   "main": "kodok",
   "also": [],
   "dur": 66,
   "qa": false,
-  "desc": "Surah An-Nasr (110) dalam animasi kertas Kodok Studio. Tiga adegan sesudah hujan reda di kolam. Dilengkapi teks Arab rasm Utsmani dan terjemahan bahasa Indonesia. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "desc": "Surah An-Naṣr (Pertolongan), surah ke-110, dalam animasi kertas Kodok Studio. Tiga adegan sesudah hujan reda di kolam. Dilengkapi teks Arab rasm Utsmani dan terjemahan Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 5.3,
-  "ver": 1797643290
+  "ver": 1797644950
  },
  {
   "id": 245,
   "ep": "kolam",
   "arsip": false,
   "slug": "al-kafirun",
-  "title": "Al-Kafirun: untukmu agamamu, untukku agamaku",
+  "title": "Al-Kāfirūn: untukmu agamamu, untukku agamaku",
   "main": "kodok",
   "also": [],
   "dur": 98,
   "qa": false,
-  "desc": "Surah Al-Kafirun (109) dalam animasi kertas Kodok Studio. Empat adegan dua daun teratai yang bersebelahan. Dilengkapi teks Arab rasm Utsmani dan terjemahan bahasa Indonesia. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "desc": "Surah Al-Kāfirūn (Orang-Orang kafir), surah ke-109, dalam animasi kertas Kodok Studio. Empat adegan dua daun teratai yang bersebelahan. Dilengkapi teks Arab rasm Utsmani dan terjemahan Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 7.3,
-  "ver": 1797643310
+  "ver": 1797643706
  },
  {
   "id": 246,
   "ep": "kolam",
   "arsip": false,
   "slug": "al-kausar",
-  "title": "Al-Kausar: nikmat yang melimpah",
+  "title": "Al-Kauṡar: nikmat yang banyak",
   "main": "kodok",
   "also": [],
   "dur": 46,
   "qa": false,
-  "desc": "Surah Al-Kausar (108) dalam animasi kertas Kodok Studio. Tiga adegan kolam yang melimpah: Ade bersyukur dan berbagi. Dilengkapi teks Arab rasm Utsmani dan terjemahan bahasa Indonesia. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "desc": "Surah Al-Kauṡar (Nikmat Yang Banyak), surah ke-108, dalam animasi kertas Kodok Studio. Tiga adegan kolam yang melimpah: Ade bersyukur dan berbagi. Dilengkapi teks Arab rasm Utsmani dan terjemahan Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 3.5,
-  "ver": 1797642698
+  "ver": 1797643706
  },
  {
   "id": 247,
   "ep": "kolam",
   "arsip": false,
   "slug": "al-maun",
-  "title": "Al-Ma'un: si pelit dan si kecil",
+  "title": "Al-Mā‘ūn: si pelit dan si kecil",
   "main": "kodok",
   "also": [],
   "dur": 93,
   "qa": false,
-  "desc": "Surah Al-Ma'un (107) dalam animasi kertas Kodok Studio. Empat adegan: kodok pelit menghardik si kecil yang lapar, lalu Ade berbagi makanannya. Dilengkapi teks Arab rasm Utsmani dan terjemahan bahasa Indonesia. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "desc": "Surah Al-Mā‘ūn (Bantuan), surah ke-107, dalam animasi kertas Kodok Studio. Empat adegan: kodok pelit menghardik si kecil yang lapar, lalu Ade berbagi makanannya. Dilengkapi teks Arab rasm Utsmani dan terjemahan Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 6.5,
-  "ver": 1797643328
+  "ver": 1797643706
  },
  {
   "id": 248,
@@ -1989,8 +1989,8 @@ window.CLIPS=[
   "also": [],
   "dur": 72,
   "qa": false,
-  "desc": "Surah Quraisy (106) dalam animasi kertas Kodok Studio. Empat adegan perjalanan pulang: musim dingin, musim panas, sampai di rumah, lalu makan dan tidur dengan aman. Dilengkapi teks Arab rasm Utsmani dan terjemahan bahasa Indonesia. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "desc": "Surah Quraisy (Orang Quraisy), surah ke-106, dalam animasi kertas Kodok Studio. Empat adegan perjalanan pulang: musim dingin, musim panas, sampai di rumah, lalu makan dan tidur dengan aman. Dilengkapi teks Arab rasm Utsmani dan terjemahan Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 5.8,
-  "ver": 1797643344
+  "ver": 1797643706
  }
 ];
