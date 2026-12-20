@@ -1864,8 +1864,8 @@ window.CLIPS=[
   "dur": 97,
   "qa": false,
   "desc": "Surah Al-Fātiḥah (Pembuka), surah ke-1, dalam animasi kertas Kodok Studio. Lima adegan kolam, dari hari pertama Ade sampai hari ini. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
-  "size": 6.9,
-  "ver": 1797646836
+  "size": 8,
+  "ver": 1797768014
  },
  {
   "id": 240,
@@ -1878,8 +1878,8 @@ window.CLIPS=[
   "dur": 73,
   "qa": false,
   "desc": "Surah An-Nās (Manusia), surah ke-114, dalam animasi kertas Kodok Studio. Empat adegan malam di kolam: bisikan gelap datang, lalu pergi. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
-  "size": 6.8,
-  "ver": 1797646850
+  "size": 8.5,
+  "ver": 1797768038
  },
  {
   "id": 241,
@@ -1892,8 +1892,8 @@ window.CLIPS=[
   "dur": 67,
   "qa": false,
   "desc": "Surah Al-Falaq (Fajar), surah ke-113, dalam animasi kertas Kodok Studio. Lima adegan dari gelap malam sampai fajar menyingsing. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
-  "size": 5.9,
-  "ver": 1797646864
+  "size": 7.2,
+  "ver": 1797768062
  },
  {
   "id": 242,
@@ -1906,8 +1906,8 @@ window.CLIPS=[
   "dur": 44,
   "qa": false,
   "desc": "Surah Al-Ikhlāṣ (Ikhlas), surah ke-112, dalam animasi kertas Kodok Studio. Empat adegan tenang di kolam pada malam hari. Allah tidak digambar. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
-  "size": 3.4,
-  "ver": 1797646872
+  "size": 4,
+  "ver": 1797768074
  },
  {
   "id": 243,
@@ -1920,8 +1920,8 @@ window.CLIPS=[
   "dur": 78,
   "qa": false,
   "desc": "Surah Al-Lahab (Gejolak Api), surah ke-111, dalam animasi kertas Kodok Studio. Lima adegan senja berupa perumpamaan, tanpa menggambar tokoh dalam surat. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
-  "size": 6,
-  "ver": 1797646888
+  "size": 7.5,
+  "ver": 1797768100
  },
  {
   "id": 244,
@@ -1934,8 +1934,8 @@ window.CLIPS=[
   "dur": 66,
   "qa": false,
   "desc": "Surah An-Naṣr (Pertolongan), surah ke-110, dalam animasi kertas Kodok Studio. Tiga adegan sesudah hujan reda di kolam. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
-  "size": 5.3,
-  "ver": 1797646902
+  "size": 6.1,
+  "ver": 1797768120
  },
  {
   "id": 245,
@@ -1948,8 +1948,8 @@ window.CLIPS=[
   "dur": 98,
   "qa": false,
   "desc": "Surah Al-Kāfirūn (Orang-Orang kafir), surah ke-109, dalam animasi kertas Kodok Studio. Empat adegan dua daun teratai yang bersebelahan. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
-  "size": 7.3,
-  "ver": 1797646920
+  "size": 8.4,
+  "ver": 1797768148
  },
  {
   "id": 246,
@@ -1962,8 +1962,8 @@ window.CLIPS=[
   "dur": 46,
   "qa": false,
   "desc": "Surah Al-Kauṡar (Nikmat Yang Banyak), surah ke-108, dalam animasi kertas Kodok Studio. Tiga adegan kolam yang melimpah: Ade bersyukur dan berbagi. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
-  "size": 3.5,
-  "ver": 1797646928
+  "size": 4.1,
+  "ver": 1797768162
  },
  {
   "id": 247,
@@ -1976,8 +1976,8 @@ window.CLIPS=[
   "dur": 93,
   "qa": false,
   "desc": "Surah Al-Mā‘ūn (Bantuan), surah ke-107, dalam animasi kertas Kodok Studio. Empat adegan: kodok pelit menghardik si kecil yang lapar, lalu Ade berbagi makanannya. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
-  "size": 6.5,
-  "ver": 1797646946
+  "size": 7.6,
+  "ver": 1797768186
  },
  {
   "id": 248,
@@ -1990,8 +1990,8 @@ window.CLIPS=[
   "dur": 72,
   "qa": false,
   "desc": "Surah Quraisy (Orang Quraisy), surah ke-106, dalam animasi kertas Kodok Studio. Empat adegan perjalanan pulang: musim dingin, musim panas, sampai di rumah, lalu makan dan tidur dengan aman. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
-  "size": 5.8,
-  "ver": 1797646960
+  "size": 7,
+  "ver": 1797768208
  },
  {
   "id": 249,
