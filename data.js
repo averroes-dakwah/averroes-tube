@@ -1992,5 +1992,19 @@ window.CLIPS=[
   "desc": "Surah Quraisy (Orang Quraisy), surah ke-106, dalam animasi kertas Kodok Studio. Empat adegan perjalanan pulang: musim dingin, musim panas, sampai di rumah, lalu makan dan tidur dengan aman. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 5.8,
   "ver": 1797646960
+ },
+ {
+  "id": 249,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "al-fil",
+  "title": "Surah Al-Fīl (Gajah)",
+  "main": "kodok",
+  "also": [],
+  "dur": 81,
+  "qa": false,
+  "desc": "Surah Al-Fīl (Gajah), surah ke-105, dalam animasi kertas Kodok Studio. Enam adegan: rumah yang tenang, pasukan bergajah datang, gajah yang tidak mau maju, burung berbondong-bondong, batu dari tanah liat yang dibakar, lalu daun-daun yang dimakan ulat. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 10.3,
+  "ver": 1797765210
  }
 ];
