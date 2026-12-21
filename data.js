@@ -2048,5 +2048,19 @@ window.CLIPS=[
   "desc": "Surah At-Takāṡur (Berbangga-Bangga Dalam Memperbanyak Dunia), surah ke-102, dalam animasi kertas Kodok Studio. Tujuh adegan berupa perumpamaan: dua tetangga yang berlomba menumpuk, kubur yang sunyi, peringatan dari Ade, pelita di malam hari, api yang terlihat dari jauh, lalu nikmat-nikmat yang akan ditanyakan. Tidak ada tokoh yang digambar di dalam api. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 10.1,
   "ver": 1797841854
+ },
+ {
+  "id": 253,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "al-qariah",
+  "title": "Surah Al-Qāri‘ah",
+  "main": "kodok",
+  "also": [],
+  "dur": 139,
+  "qa": false,
+  "desc": "Surah Al-Qāri‘ah, surah ke-101, dalam animasi kertas Kodok Studio. Sembilan adegan berupa perumpamaan: sore yang tenang, ketukan yang menggetarkan, laron yang beterbangan, gunung yang terurai seperti bulu, timbangan kebaikan yang berat dan yang ringan, lalu api yang sangat panas. Tidak ada tokoh yang digambar di dalam api. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 17.4,
+  "ver": 1797847688
  }
 ];
