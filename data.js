@@ -2132,5 +2132,19 @@ window.CLIPS=[
   "desc": "Surah Al-‘Alaq (Segumpal Darah), surah ke-96, dalam animasi kertas Kodok Studio. Dua puluh adegan berupa perumpamaan: gua di malam turunnya wahyu pertama, membaca dan belajar dengan pena, kodok yang melampaui batas karena merasa serba cukup, yang melarang orang salat, lalu ajakan untuk tidak mengikutinya dan bersujud. Nabi, malaikat, dan orang yang salat tidak digambar. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 23,
   "ver": 1797862850
+ },
+ {
+  "id": 259,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "at-tin",
+  "title": "Surah At-Tīn (Buah Tin)",
+  "main": "kodok",
+  "also": [],
+  "dur": 122,
+  "qa": false,
+  "desc": "Surah At-Tīn (Buah Tin), surah ke-95, dalam animasi kertas Kodok Studio. Sepuluh adegan: pohon tin dan pohon zaitun, gunung Sinai, negeri yang aman, lalu perumpamaan tentang manusia yang diciptakan dalam bentuk terbaik, anak tangga yang turun ke tempat paling rendah, orang yang beriman dan berbuat baik dengan pahala yang tidak putus-putusnya, dan timbangan keadilan. Ka'bah, para nabi, dan neraka tidak digambar. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 12.9,
+  "ver": 1797880122
  }
 ];
