@@ -2174,5 +2174,19 @@ window.CLIPS=[
   "desc": "Surah Aḍ-Ḍuḥā (Duha), surah ke-93, dalam animasi kertas Kodok Studio. Dua belas adegan berupa perumpamaan: pagi duha dan malam yang sunyi, kasih Allah yang tidak pernah meninggalkan, tunas kecil yang dilindungi, petunjuk yang menerangi jalan, piring kosong yang dicukupkan, lalu ajakan menyayangi anak yatim, tidak menghardik orang yang meminta, dan mensyukuri nikmat. Nabi tidak digambar. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 14.1,
   "ver": 1797883682
+ },
+ {
+  "id": 262,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "al-lail",
+  "title": "Surah Al-Lail (Malam)",
+  "main": "kodok",
+  "also": [],
+  "dur": 285,
+  "qa": false,
+  "desc": "Surah Al-Lail (Malam), surah ke-92, dalam animasi kertas Kodok Studio. Dua puluh dua adegan berupa perumpamaan: malam dan siang, usaha yang beraneka ragam, kodok dermawan yang jalannya dimudahkan, kodok kikir yang jalannya makin sulit dan hartanya tidak bisa menolong, peringatan tentang api, lalu memberi hanya untuk mencari rida Allah. Tidak ada tokoh yang digambar di dalam api maupun di taman balasan. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 28.2,
+  "ver": 1797885286
  }
 ];
