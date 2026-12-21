@@ -2006,5 +2006,19 @@ window.CLIPS=[
   "desc": "Surah Al-Fīl (Gajah), surah ke-105, dalam animasi kertas Kodok Studio. Enam adegan: rumah yang tenang, pasukan bergajah datang, gajah yang tidak mau maju, burung berbondong-bondong, batu dari tanah liat yang dibakar, lalu daun-daun yang dimakan ulat. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 10.3,
   "ver": 1797765210
+ },
+ {
+  "id": 250,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "al-humazah",
+  "title": "Surah Al-Humazah (Pengumpat)",
+  "main": "kodok",
+  "also": [],
+  "dur": 121,
+  "qa": false,
+  "desc": "Surah Al-Humazah (Pengumpat), surah ke-104, dalam animasi kertas Kodok Studio. Sembilan adegan berupa perumpamaan: kodok yang suka mencela, menumpuk dan menghitung harta, menara koin yang runtuh, lalu api yang tertutup rapat dan tiang-tiang yang panjang. Tidak ada tokoh yang digambar di dalam api. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 15.2,
+  "ver": 1797817214
  }
 ];
