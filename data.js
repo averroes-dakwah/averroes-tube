@@ -2034,5 +2034,19 @@ window.CLIPS=[
   "desc": "Surah Al-‘Aṣr (Masa), surah ke-103, dalam animasi kertas Kodok Studio. Tujuh adegan: pagi hari, jam pasir, hari yang habis untuk tidur, lalu empat hal yang menyelamatkan: beriman, beramal saleh, saling menasihati untuk kebenaran, dan kesabaran. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 4.5,
   "ver": 1797840262
+ },
+ {
+  "id": 252,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "at-takasur",
+  "title": "Surah At-Takāṡur (Berbangga-Bangga Dalam Memperbanyak Dunia)",
+  "main": "kodok",
+  "also": [],
+  "dur": 108,
+  "qa": false,
+  "desc": "Surah At-Takāṡur (Berbangga-Bangga Dalam Memperbanyak Dunia), surah ke-102, dalam animasi kertas Kodok Studio. Tujuh adegan berupa perumpamaan: dua tetangga yang berlomba menumpuk, kubur yang sunyi, peringatan dari Ade, pelita di malam hari, api yang terlihat dari jauh, lalu nikmat-nikmat yang akan ditanyakan. Tidak ada tokoh yang digambar di dalam api. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 10.1,
+  "ver": 1797841854
  }
 ];
