@@ -2160,5 +2160,19 @@ window.CLIPS=[
   "desc": "Surah Asy-Syarḥ (Pelapangan), surah ke-94, dalam animasi kertas Kodok Studio. Sembilan adegan berupa perumpamaan: hari yang terasa berat, hati yang dilapangkan, batu beban yang diangkat, menara tempat nama Nabi selalu disebut, jalan menanjak di tengah hujan yang berakhir dengan pelangi, lalu menanam kebaikan satu demi satu dan berharap hanya kepada Allah. Nabi tidak digambar. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 9.9,
   "ver": 1797881438
+ },
+ {
+  "id": 261,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "ad-duha",
+  "title": "Surah Aḍ-Ḍuḥā (Duha)",
+  "main": "kodok",
+  "also": [],
+  "dur": 152,
+  "qa": false,
+  "desc": "Surah Aḍ-Ḍuḥā (Duha), surah ke-93, dalam animasi kertas Kodok Studio. Dua belas adegan berupa perumpamaan: pagi duha dan malam yang sunyi, kasih Allah yang tidak pernah meninggalkan, tunas kecil yang dilindungi, petunjuk yang menerangi jalan, piring kosong yang dicukupkan, lalu ajakan menyayangi anak yatim, tidak menghardik orang yang meminta, dan mensyukuri nikmat. Nabi tidak digambar. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 14.1,
+  "ver": 1797883682
  }
 ];
