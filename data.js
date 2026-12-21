@@ -2118,5 +2118,19 @@ window.CLIPS=[
   "desc": "Surah Al-Qadr (Al-Qadar), surah ke-97, dalam animasi kertas Kodok Studio. Tujuh adegan: malam yang sunyi, cahaya turunnya Al-Qur'an, seribu titik untuk seribu bulan dan satu malam yang lebih baik, titik-titik cahaya yang turun, lalu kedamaian sampai terbit fajar. Malaikat dan Jibril tidak digambar. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 9.6,
   "ver": 1797859050
+ },
+ {
+  "id": 258,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "al-alaq",
+  "title": "Surah Al-‘Alaq (Segumpal Darah)",
+  "main": "kodok",
+  "also": [],
+  "dur": 249,
+  "qa": false,
+  "desc": "Surah Al-‘Alaq (Segumpal Darah), surah ke-96, dalam animasi kertas Kodok Studio. Dua puluh adegan berupa perumpamaan: gua di malam turunnya wahyu pertama, membaca dan belajar dengan pena, kodok yang melampaui batas karena merasa serba cukup, yang melarang orang salat, lalu ajakan untuk tidak mengikutinya dan bersujud. Nabi, malaikat, dan orang yang salat tidak digambar. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 23,
+  "ver": 1797862850
  }
 ];
