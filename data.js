@@ -2146,5 +2146,19 @@ window.CLIPS=[
   "desc": "Surah At-Tīn (Buah Tin), surah ke-95, dalam animasi kertas Kodok Studio. Sepuluh adegan: pohon tin dan pohon zaitun, gunung Sinai, negeri yang aman, lalu perumpamaan tentang manusia yang diciptakan dalam bentuk terbaik, anak tangga yang turun ke tempat paling rendah, orang yang beriman dan berbuat baik dengan pahala yang tidak putus-putusnya, dan timbangan keadilan. Ka'bah, para nabi, dan neraka tidak digambar. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 12.9,
   "ver": 1797880122
+ },
+ {
+  "id": 260,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "asy-syarh",
+  "title": "Surah Asy-Syarḥ (Pelapangan)",
+  "main": "kodok",
+  "also": [],
+  "dur": 97,
+  "qa": false,
+  "desc": "Surah Asy-Syarḥ (Pelapangan), surah ke-94, dalam animasi kertas Kodok Studio. Sembilan adegan berupa perumpamaan: hari yang terasa berat, hati yang dilapangkan, batu beban yang diangkat, menara tempat nama Nabi selalu disebut, jalan menanjak di tengah hujan yang berakhir dengan pelangi, lalu menanam kebaikan satu demi satu dan berharap hanya kepada Allah. Nabi tidak digambar. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 9.9,
+  "ver": 1797881438
  }
 ];
