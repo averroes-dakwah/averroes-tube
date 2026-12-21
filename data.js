@@ -2076,5 +2076,19 @@ window.CLIPS=[
   "desc": "Surah Al-‘Ādiyāt (Kuda Perang Yang Berlari Kencang), surah ke-100, dalam animasi kertas Kodok Studio. Dua belas adegan: kuda-kuda yang berlari kencang sebelum fajar, percikan bunga api, serangan di waktu pagi dan debu yang beterbangan, lalu perumpamaan kodok yang lupa bersyukur dan terlalu cinta pada harta, isi kubur yang dikeluarkan, isi dada yang ditampakkan, dan catatan yang tidak melewatkan apa pun. Musuh dan isi kubur tidak digambar. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 13.6,
   "ver": 1797850190
+ },
+ {
+  "id": 255,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "az-zalzalah",
+  "title": "Surah Az-Zalzalah (Guncangan)",
+  "main": "kodok",
+  "also": [],
+  "dur": 133,
+  "qa": false,
+  "desc": "Surah Az-Zalzalah (Guncangan), surah ke-99, dalam animasi kertas Kodok Studio. Sembilan adegan berupa perumpamaan: hari yang biasa, bumi yang diguncangkan dan mengeluarkan isinya, bumi yang menyampaikan beritanya, kodok-kodok kecil yang terpencar lalu diperlihatkan catatan perbuatannya, dan kaca pembesar yang menunjukkan bahwa kebaikan maupun kejahatan sekecil apa pun terlihat. Kubur tidak digambar. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 12.5,
+  "ver": 1797851480
  }
 ];
