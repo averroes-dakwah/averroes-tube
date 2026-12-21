@@ -2020,5 +2020,19 @@ window.CLIPS=[
   "desc": "Surah Al-Humazah (Pengumpat), surah ke-104, dalam animasi kertas Kodok Studio. Sembilan adegan berupa perumpamaan: kodok yang suka mencela, menumpuk dan menghitung harta, menara koin yang runtuh, lalu api yang tertutup rapat dan tiang-tiang yang panjang. Tidak ada tokoh yang digambar di dalam api. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 15.2,
   "ver": 1797817214
+ },
+ {
+  "id": 251,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "al-asr",
+  "title": "Surah Al-‘Aṣr (Masa)",
+  "main": "kodok",
+  "also": [],
+  "dur": 55,
+  "qa": false,
+  "desc": "Surah Al-‘Aṣr (Masa), surah ke-103, dalam animasi kertas Kodok Studio. Tujuh adegan: pagi hari, jam pasir, hari yang habis untuk tidur, lalu empat hal yang menyelamatkan: beriman, beramal saleh, saling menasihati untuk kebenaran, dan kesabaran. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 4.5,
+  "ver": 1797840262
  }
 ];
