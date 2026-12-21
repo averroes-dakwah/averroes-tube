@@ -2202,5 +2202,19 @@ window.CLIPS=[
   "desc": "Surah Asy-Syams (Matahari), surah ke-91, dalam animasi kertas Kodok Studio. Tujuh belas adegan: matahari, bulan, siang, malam, langit, dan bumi; jiwa yang digambarkan sebagai hati, beruntung bila dibersihkan dan rugi bila dikotori; lalu kisah kaum Samud dan unta betina Allah. Nabi Saleh dan penyembelihan unta tidak digambar, dan tidak ada tokoh saat negeri itu diratakan. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 25.8,
   "ver": 1797886058
+ },
+ {
+  "id": 264,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "al-balad",
+  "title": "Surah Al-Balad (Negeri)",
+  "main": "kodok",
+  "also": [],
+  "dur": 284,
+  "qa": false,
+  "desc": "Surah Al-Balad (Negeri), surah ke-90, dalam animasi kertas Kodok Studio. Dua puluh dua adegan berupa perumpamaan: negeri yang aman, hidup yang penuh perjuangan, kodok yang membanggakan hartanya, dua jalan, lalu jalan yang mendaki: membebaskan yang terbelenggu, memberi makan saat kelaparan kepada anak yatim dan orang miskin, serta saling berpesan untuk sabar dan berkasih sayang. Ka'bah dan Nabi tidak digambar, dan tidak ada tokoh di dalam api. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 29.7,
+  "ver": 1797887074
  }
 ];
