@@ -2188,5 +2188,19 @@ window.CLIPS=[
   "desc": "Surah Al-Lail (Malam), surah ke-92, dalam animasi kertas Kodok Studio. Dua puluh dua adegan berupa perumpamaan: malam dan siang, usaha yang beraneka ragam, kodok dermawan yang jalannya dimudahkan, kodok kikir yang jalannya makin sulit dan hartanya tidak bisa menolong, peringatan tentang api, lalu memberi hanya untuk mencari rida Allah. Tidak ada tokoh yang digambar di dalam api maupun di taman balasan. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 28.2,
   "ver": 1797885286
+ },
+ {
+  "id": 263,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "asy-syams",
+  "title": "Surah Asy-Syams (Matahari)",
+  "main": "kodok",
+  "also": [],
+  "dur": 217,
+  "qa": false,
+  "desc": "Surah Asy-Syams (Matahari), surah ke-91, dalam animasi kertas Kodok Studio. Tujuh belas adegan: matahari, bulan, siang, malam, langit, dan bumi; jiwa yang digambarkan sebagai hati, beruntung bila dibersihkan dan rugi bila dikotori; lalu kisah kaum Samud dan unta betina Allah. Nabi Saleh dan penyembelihan unta tidak digambar, dan tidak ada tokoh saat negeri itu diratakan. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 25.8,
+  "ver": 1797886058
  }
 ];
