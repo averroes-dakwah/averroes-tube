@@ -2062,5 +2062,19 @@ window.CLIPS=[
   "desc": "Surah Al-Qāri‘ah, surah ke-101, dalam animasi kertas Kodok Studio. Sembilan adegan berupa perumpamaan: sore yang tenang, ketukan yang menggetarkan, laron yang beterbangan, gunung yang terurai seperti bulu, timbangan kebaikan yang berat dan yang ringan, lalu api yang sangat panas. Tidak ada tokoh yang digambar di dalam api. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 17.4,
   "ver": 1797847688
+ },
+ {
+  "id": 254,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "al-adiyat",
+  "title": "Surah Al-‘Ādiyāt (Kuda Perang Yang Berlari Kencang)",
+  "main": "kodok",
+  "also": [],
+  "dur": 146,
+  "qa": false,
+  "desc": "Surah Al-‘Ādiyāt (Kuda Perang Yang Berlari Kencang), surah ke-100, dalam animasi kertas Kodok Studio. Dua belas adegan: kuda-kuda yang berlari kencang sebelum fajar, percikan bunga api, serangan di waktu pagi dan debu yang beterbangan, lalu perumpamaan kodok yang lupa bersyukur dan terlalu cinta pada harta, isi kubur yang dikeluarkan, isi dada yang ditampakkan, dan catatan yang tidak melewatkan apa pun. Musuh dan isi kubur tidak digambar. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 13.6,
+  "ver": 1797850190
  }
 ];
