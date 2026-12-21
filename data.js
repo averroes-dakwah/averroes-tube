@@ -2090,5 +2090,19 @@ window.CLIPS=[
   "desc": "Surah Az-Zalzalah (Guncangan), surah ke-99, dalam animasi kertas Kodok Studio. Sembilan adegan berupa perumpamaan: hari yang biasa, bumi yang diguncangkan dan mengeluarkan isinya, bumi yang menyampaikan beritanya, kodok-kodok kecil yang terpencar lalu diperlihatkan catatan perbuatannya, dan kaca pembesar yang menunjukkan bahwa kebaikan maupun kejahatan sekecil apa pun terlihat. Kubur tidak digambar. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 12.5,
   "ver": 1797851480
+ },
+ {
+  "id": 256,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "al-bayyinah",
+  "title": "Surah Al-Bayyinah (Bukti Nyata)",
+  "main": "kodok",
+  "also": [],
+  "dur": 302,
+  "qa": false,
+  "desc": "Surah Al-Bayyinah (Bukti Nyata), surah ke-98, dalam animasi kertas Kodok Studio. Dua puluh adegan berupa perumpamaan: malam yang gelap, cahaya bukti yang nyata, lembaran-lembaran suci, agama yang lurus (ikhlas, istikamah, salat, zakat), lalu dua balasan. Rasul, golongan mana pun, dan penghuni surga atau neraka tidak digambar. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 32.4,
+  "ver": 1797853956
  }
 ];
