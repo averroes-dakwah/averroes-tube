@@ -2216,5 +2216,19 @@ window.CLIPS=[
   "desc": "Surah Al-Balad (Negeri), surah ke-90, dalam animasi kertas Kodok Studio. Dua puluh dua adegan berupa perumpamaan: negeri yang aman, hidup yang penuh perjuangan, kodok yang membanggakan hartanya, dua jalan, lalu jalan yang mendaki: membebaskan yang terbelenggu, memberi makan saat kelaparan kepada anak yatim dan orang miskin, serta saling berpesan untuk sabar dan berkasih sayang. Ka'bah dan Nabi tidak digambar, dan tidak ada tokoh di dalam api. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 29.7,
   "ver": 1797887074
+ },
+ {
+  "id": 265,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "al-fajr",
+  "title": "Surah Al-Fajr (Fajar)",
+  "main": "kodok",
+  "also": [],
+  "dur": 479,
+  "qa": false,
+  "desc": "Surah Al-Fajr (Fajar), surah ke-89, dalam animasi kertas Kodok Studio. Tiga puluh tujuh adegan berupa perumpamaan: fajar dan sepuluh malam, kaum 'Ad, Samud, dan Fir'aun yang berbuat kerusakan, nikmat dan rezeki yang sempit sebagai ujian, anak yatim dan orang miskin yang diabaikan, hari ketika bumi diguncangkan, lalu panggilan kepada jiwa yang tenang. Malaikat tidak digambar, dan tidak ada tokoh di dalam api maupun di taman balasan. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 54.8,
+  "ver": 1797888716
  }
 ];
