@@ -2104,5 +2104,19 @@ window.CLIPS=[
   "desc": "Surah Al-Bayyinah (Bukti Nyata), surah ke-98, dalam animasi kertas Kodok Studio. Dua puluh adegan berupa perumpamaan: malam yang gelap, cahaya bukti yang nyata, lembaran-lembaran suci, agama yang lurus (ikhlas, istikamah, salat, zakat), lalu dua balasan. Rasul, golongan mana pun, dan penghuni surga atau neraka tidak digambar. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 32.4,
   "ver": 1797853956
+ },
+ {
+  "id": 257,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "al-qadr",
+  "title": "Surah Al-Qadr (Al-Qadar)",
+  "main": "kodok",
+  "also": [],
+  "dur": 101,
+  "qa": false,
+  "desc": "Surah Al-Qadr (Al-Qadar), surah ke-97, dalam animasi kertas Kodok Studio. Tujuh adegan: malam yang sunyi, cahaya turunnya Al-Qur'an, seribu titik untuk seribu bulan dan satu malam yang lebih baik, titik-titik cahaya yang turun, lalu kedamaian sampai terbit fajar. Malaikat dan Jibril tidak digambar. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 9.6,
+  "ver": 1797859050
  }
 ];
