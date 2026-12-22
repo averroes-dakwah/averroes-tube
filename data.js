@@ -2258,5 +2258,19 @@ window.CLIPS=[
   "desc": "Surah Al-A‘lā (Yang Maha Tinggi), surah ke-87, dalam animasi kertas Kodok Studio. Dua puluh satu adegan berupa perumpamaan: menyucikan nama Allah Yang Maha Tinggi, ciptaan yang disempurnakan dan diberi petunjuk, rumput yang menghijau lalu mengering, peringatan yang disampaikan, beruntungnya orang yang menyucikan diri, serta akhirat yang lebih baik dan lebih kekal. Nabi dan orang yang salat tidak digambar, dan tidak ada tokoh di dalam api. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 25.6,
   "ver": 1797905904
+ },
+ {
+  "id": 268,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "at-tariq",
+  "title": "Surah Aṭ-Ṭāriq (Yang Datang Pada Malam Hari)",
+  "main": "kodok",
+  "also": [],
+  "dur": 230,
+  "qa": false,
+  "desc": "Surah Aṭ-Ṭāriq (Yang Datang Pada Malam Hari), surah ke-86, dalam animasi kertas Kodok Studio. Delapan belas adegan berupa perumpamaan: bintang yang bersinar tajam di malam hari, penjagaan atas setiap orang, asal penciptaan manusia dari setetes air, hari ketika segala rahasia ditampakkan, langit yang menurunkan hujan dan bumi yang merekah, serta Al-Qur'an sebagai pemisah yang benar dan yang salah. Malaikat tidak digambar. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 19.9,
+  "ver": 1797906436
  }
 ];
