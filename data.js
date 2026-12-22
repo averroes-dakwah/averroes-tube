@@ -2314,5 +2314,19 @@ window.CLIPS=[
   "desc": "Surah Al-Muṭaffifīn (Orang-Orang Yang Curang), surah ke-83, dalam animasi kertas Kodok Studio. Tiga puluh sembilan adegan berupa perumpamaan: pedagang yang curang dalam menakar dan menimbang, catatan orang durhaka dalam Sijjin dan catatan orang berbakti dalam 'Illiyyin, nikmat bagi yang berbakti, serta mereka yang dahulu menertawakan orang beriman. Malaikat tidak digambar, dan tidak ada tokoh di dalam api maupun di taman balasan. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 39.5,
   "ver": 1797927396
+ },
+ {
+  "id": 272,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "al-infitar",
+  "title": "Surah Al-Infiṭār (Terbelah)",
+  "main": "kodok",
+  "also": [],
+  "dur": 274,
+  "qa": false,
+  "desc": "Surah Al-Infiṭār (Terbelah), surah ke-82, dalam animasi kertas Kodok Studio. Dua puluh satu adegan berupa perumpamaan: langit yang terbelah, bintang yang berjatuhan, lautan yang meluap, manusia yang lalai terhadap Tuhannya Yang Maha Mulia, para pencatat amal, dan hari Pembalasan. Malaikat dan isi kubur tidak digambar, dan tidak ada tokoh di dalam api maupun di taman balasan. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 31.2,
+  "ver": 1797927648
  }
 ];
