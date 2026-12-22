@@ -2272,5 +2272,19 @@ window.CLIPS=[
   "desc": "Surah Aṭ-Ṭāriq (Yang Datang Pada Malam Hari), surah ke-86, dalam animasi kertas Kodok Studio. Delapan belas adegan berupa perumpamaan: bintang yang bersinar tajam di malam hari, penjagaan atas setiap orang, asal penciptaan manusia dari setetes air, hari ketika segala rahasia ditampakkan, langit yang menurunkan hujan dan bumi yang merekah, serta Al-Qur'an sebagai pemisah yang benar dan yang salah. Malaikat tidak digambar. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 19.9,
   "ver": 1797906436
+ },
+ {
+  "id": 269,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "al-buruj",
+  "title": "Surah Al-Burūj (Gugusan Bintang)",
+  "main": "kodok",
+  "also": [],
+  "dur": 377,
+  "qa": false,
+  "desc": "Surah Al-Burūj (Gugusan Bintang), surah ke-85, dalam animasi kertas Kodok Studio. Tiga puluh adegan berupa perumpamaan: langit dengan gugusan bintang, kisah para pembuat parit, keteguhan orang-orang beriman, balasan bagi yang menyakiti mereka dan bagi yang berbuat baik, Allah Yang Maha Pengampun lagi Maha Pengasih, serta Al-Qur'an yang mulia dan terjaga. Orang beriman tidak digambar disiksa, dan tidak ada tokoh di dalam api maupun di taman balasan. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 40.4,
+  "ver": 1797910004
  }
 ];
