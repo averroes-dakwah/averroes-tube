@@ -2300,5 +2300,19 @@ window.CLIPS=[
   "desc": "Surah Al-Insyiqāq (Terbelah), surah ke-84, dalam animasi kertas Kodok Studio. Dua puluh sembilan adegan berupa perumpamaan: langit yang terbelah dan bumi yang diratakan, perjalanan manusia menuju Tuhannya, catatan yang diterima dari kanan dan dari belakang punggung, senja, malam, dan bulan purnama, hidup yang dijalani tingkat demi tingkat, serta pahala yang tidak putus-putus. Tidak ada tokoh di dalam api maupun di taman balasan. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 36.8,
   "ver": 1797911256
+ },
+ {
+  "id": 271,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "al-mutaffifin",
+  "title": "Surah Al-Muṭaffifīn (Orang-Orang Yang Curang)",
+  "main": "kodok",
+  "also": [],
+  "dur": 600,
+  "qa": false,
+  "desc": "Surah Al-Muṭaffifīn (Orang-Orang Yang Curang), surah ke-83, dalam animasi kertas Kodok Studio. Tiga puluh sembilan adegan berupa perumpamaan: pedagang yang curang dalam menakar dan menimbang, catatan orang durhaka dalam Sijjin dan catatan orang berbakti dalam 'Illiyyin, nikmat bagi yang berbakti, serta mereka yang dahulu menertawakan orang beriman. Malaikat tidak digambar, dan tidak ada tokoh di dalam api maupun di taman balasan. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 39.5,
+  "ver": 1797927396
  }
 ];
