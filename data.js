@@ -2342,5 +2342,19 @@ window.CLIPS=[
   "desc": "Surah At-Takwīr (Penggulungan), surah ke-81, dalam animasi kertas Kodok Studio. Tiga puluh satu adegan berupa perumpamaan: matahari yang digulung, bintang yang berjatuhan, gunung yang dihancurkan, lembaran amal yang dibuka, sumpah demi bintang, malam, dan subuh, serta Al-Qur'an sebagai peringatan bagi semesta alam. Jibril, Nabi, setan, dan bayi yang dikubur tidak digambar, dan tidak ada tokoh di dalam api maupun di taman balasan. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 34.2,
   "ver": 1797929230
+ },
+ {
+  "id": 274,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "abasa",
+  "title": "Surah ‘Abasa (Berwajah Masam)",
+  "main": "kodok",
+  "also": [],
+  "dur": 513,
+  "qa": false,
+  "desc": "Surah ‘Abasa (Berwajah Masam), surah ke-80, dalam animasi kertas Kodok Studio. Empat puluh tiga adegan berupa perumpamaan: teguran tentang seorang tunanetra yang datang ingin belajar, Al-Qur'an sebagai peringatan, asal-usul manusia, makanan yang ditumbuhkan dari bumi, dan hari ketika setiap orang sibuk dengan urusannya. Nabi dan sahabat yang tunanetra tidak digambar (hanya cahaya majelis dan sebatang tongkat), begitu pula malaikat. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 34.6,
+  "ver": 1797930680
  }
 ];
