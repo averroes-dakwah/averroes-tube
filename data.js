@@ -2244,5 +2244,19 @@ window.CLIPS=[
   "desc": "Surah Al-Gāsyiyah (Hari Kiamat Yang Menghilangkan Kesadaran), surah ke-88, dalam animasi kertas Kodok Studio. Dua puluh tujuh adegan berupa perumpamaan: kabar tentang hari Kiamat, wajah-wajah yang tertunduk dan wajah-wajah yang berseri, taman dengan mata air, dipan, gelas, bantal, dan permadani, lalu ajakan memperhatikan unta, langit, gunung, dan bumi. Nabi tidak digambar, dan tidak ada tokoh di dalam api maupun di taman balasan. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 35.9,
   "ver": 1797905130
+ },
+ {
+  "id": 267,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "al-ala",
+  "title": "Surah Al-A‘lā (Yang Maha Tinggi)",
+  "main": "kodok",
+  "also": [],
+  "dur": 254,
+  "qa": false,
+  "desc": "Surah Al-A‘lā (Yang Maha Tinggi), surah ke-87, dalam animasi kertas Kodok Studio. Dua puluh satu adegan berupa perumpamaan: menyucikan nama Allah Yang Maha Tinggi, ciptaan yang disempurnakan dan diberi petunjuk, rumput yang menghijau lalu mengering, peringatan yang disampaikan, beruntungnya orang yang menyucikan diri, serta akhirat yang lebih baik dan lebih kekal. Nabi dan orang yang salat tidak digambar, dan tidak ada tokoh di dalam api. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 25.6,
+  "ver": 1797905904
  }
 ];
