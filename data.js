@@ -2454,5 +2454,19 @@ window.CLIPS=[
   "desc": "Surah An-Nāzi‘āt (Yang Mencabut Dengan Keras), surah ke-79, dalam animasi kertas Kodok Studio. Empat puluh delapan adegan berupa perumpamaan: sumpah demi para malaikat, tiupan yang mengguncang, kisah Nabi Musa dan Fir'aun, langit, bumi, dan gunung, malapetaka terbesar, serta pertanyaan tentang kapan hari Kiamat. Malaikat dan Nabi Musa tidak digambar, Fir'aun digambar sebagai kodok bermahkota, dan tidak ada tokoh di dalam api maupun di taman balasan. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 36.7,
   "ver": 1797933416
+ },
+ {
+  "id": 282,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "an-naba",
+  "title": "Surah An-Naba' (Berita)",
+  "main": "kodok",
+  "also": [],
+  "dur": 663,
+  "qa": false,
+  "desc": "Surah An-Naba' (Berita), surah ke-78, dalam animasi kertas Kodok Studio. Perumpamaan tentang berita yang besar: bumi sebagai hamparan, gunung sebagai pasak, tidur, malam, siang, tujuh langit, matahari, dan hujan; lalu hari Keputusan, balasan bagi yang melampaui batas, dan kemenangan bagi yang bertakwa. Malaikat dan Ruh tidak digambar, dan tidak ada tokoh di dalam api maupun di taman balasan. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 39.6,
+  "ver": 1797934366
  }
 ];
