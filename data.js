@@ -2328,5 +2328,19 @@ window.CLIPS=[
   "desc": "Surah Al-Infiṭār (Terbelah), surah ke-82, dalam animasi kertas Kodok Studio. Dua puluh satu adegan berupa perumpamaan: langit yang terbelah, bintang yang berjatuhan, lautan yang meluap, manusia yang lalai terhadap Tuhannya Yang Maha Mulia, para pencatat amal, dan hari Pembalasan. Malaikat dan isi kubur tidak digambar, dan tidak ada tokoh di dalam api maupun di taman balasan. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 31.2,
   "ver": 1797927648
+ },
+ {
+  "id": 273,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "at-takwir",
+  "title": "Surah At-Takwīr (Penggulungan)",
+  "main": "kodok",
+  "also": [],
+  "dur": 360,
+  "qa": false,
+  "desc": "Surah At-Takwīr (Penggulungan), surah ke-81, dalam animasi kertas Kodok Studio. Tiga puluh satu adegan berupa perumpamaan: matahari yang digulung, bintang yang berjatuhan, gunung yang dihancurkan, lembaran amal yang dibuka, sumpah demi bintang, malam, dan subuh, serta Al-Qur'an sebagai peringatan bagi semesta alam. Jibril, Nabi, setan, dan bayi yang dikubur tidak digambar, dan tidak ada tokoh di dalam api maupun di taman balasan. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 34.2,
+  "ver": 1797929230
  }
 ];
