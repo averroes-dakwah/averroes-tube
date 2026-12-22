@@ -2358,6 +2358,20 @@ window.CLIPS=[
   "ver": 1797930680
  },
  {
+  "id": 275,
+  "ep": "madkhal",
+  "arsip": false,
+  "slug": "madkhal-mengenal-fiqih",
+  "title": "Madkhal Fiqih #1: Mengenal Fiqih",
+  "main": "kodok",
+  "also": [],
+  "dur": 258,
+  "qa": false,
+  "desc": "Pintu masuk ilmu fiqih: arti fiqih secara bahasa, syar'i, dan istilah, apa yang dibahas fiqih, buah dan keutamaannya, serta kapan belajar fiqih menjadi fardhu 'ain dan fardhu kifayah. Animasi 3D Kodok Studio bersama Zaid dan Ustadz. Para sahabat, tabi'in, dan imam tidak digambar sebagai tokoh, hanya sebagai lentera; Nabi tidak digambar. Sumber: Haqibah at-Ta'hil al-Fiqhi jilid 1, bagian al-Madkhal ila al-Fiqh al-Islami (D. Amir Bahjat).",
+  "size": 27.4,
+  "ver": 1797931711
+ },
+ {
   "id": 276,
   "ep": "madkhal",
   "arsip": false,
@@ -2428,7 +2442,7 @@ window.CLIPS=[
   "ver": 1797931712
  },
  {
-  "id": 275,
+  "id": 281,
   "ep": "kolam",
   "arsip": false,
   "slug": "an-naziat",
