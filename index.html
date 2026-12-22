@@ -12,7 +12,7 @@
   --chip:rgba(0,0,0,.05); --chip-h:rgba(0,0,0,.1); --chip-on:#0f0f0f; --chip-on-fg:#fff;
   --hover:rgba(0,0,0,.05); --active:rgba(0,0,0,.1); --box:rgba(0,0,0,.05);
   --search-bg:#fff; --search-line:#ccc; --search-btn:#f8f8f8; --accent:#E63B2E; --focus:#1c62b9;
-  --header-h:56px; --ep1:#E63B2E; --ep2:#1F8F5A; --ep3:#2E5BE6; --kolam:#5B9A32; --side-w:240px; --mini-w:72px;
+  --header-h:56px; --ep1:#E63B2E; --ep2:#1F8F5A; --ep3:#2E5BE6; --kolam:#5B9A32; --madkhal:#C2872B; --side-w:240px; --mini-w:72px;
 }
 :root[data-theme="dark"]{
   --bg:#0f0f0f; --fg:#f1f1f1; --fg2:#aaa; --line:rgba(255,255,255,.2);
@@ -194,7 +194,7 @@ body.watching.drawer .header .h-center,body.watching.drawer .header .h-right{dis
 <div class="scrim" id="scrim"></div>
 <main id="app"></main>
 <div class="toast" id="toast" role="status"></div>
-<script src="data.js?v=20261222p"></script>
+<script src="data.js?v=20261222q"></script>
 <script>
 (function(){
 "use strict";
@@ -216,17 +216,18 @@ var SPK={
   kodok:{name:"Kodok Studio",role:"Animasi kertas · @kodok.studio",col:"#5B9A32",ini:"K"}
 };
 /* episodes, newest first; each one is its own section on the home page */
-var EPS=["ep3","podcast","ngulik","kolam"];
+var EPS=["madkhal","ep3","podcast","ngulik","kolam"];
 var EP={
   ep3:{no:3,name:"Umur 50 Bisa Pakai AI Agent. Kamu Kapan?!",kind:"Podcast Averroes",date:"Minggu, 13 Desember 2026",short:"13 Des 2026",col:"var(--ep3)",order:["wisnu","sam","ferdian","dery3"],tag:"#PodcastAverroes"},
   podcast:{no:2,name:"Ustadz, Bos Kopi & Kreator Ngobrolin AI?!",kind:"Podcast Spesial",date:"Minggu, 6 Desember 2026",short:"6 Des 2026",col:"var(--ep2)",order:["adni","fano","ogut"],tag:"#PodcastAverroes"},
   ngulik:{no:1,name:"Ngulik AI Agent",kind:"Grand Opening Averroes",date:"Sabtu, 28 November 2026",short:"28 Nov 2026",col:"var(--ep1)",order:["fida","devin","andika","dery","ade"],tag:"#NgulikAIAgent"},
   /* a series, not an episode: "lab" replaces the "Ep n" wording, "dot" the number */
-  kolam:{no:0,lab:"Kolam Kertas",dot:"K",name:"Juz Amma bersama Ade si Kodok",kind:"Animasi murotal anak",date:"Desember 2026",short:"Des 2026",col:"var(--kolam)",order:["kodok"],tag:"#KolamKertas #JuzAmma"}
+  kolam:{no:0,lab:"Kolam Kertas",dot:"K",name:"Juz Amma bersama Ade si Kodok",kind:"Animasi murotal anak",date:"Desember 2026",short:"Des 2026",col:"var(--kolam)",order:["kodok"],tag:"#KolamKertas #JuzAmma"},
+  madkhal:{no:0,lab:"Madkhal Fiqih",badge:"MADKHAL",dot:"M",name:"Pintu Masuk Ilmu Fiqih bersama Zaid",kind:"Animasi belajar fiqih",date:"Desember 2026",short:"Des 2026",col:"var(--madkhal)",order:["kodok"],tag:"#MadkhalFiqih #BelajarFiqih"}
 };
 function eL(E){return E.lab||"Ep "+E.no}
 function eF(E){return E.lab||"Episode "+E.no}
-function epOf(k){for(var i=0;i<EPS.length;i++)if(EP[EPS[i]].order.indexOf(k)>=0)return EPS[i];return ""}
+function epOf(k){for(var i=EPS.length-1;i>=0;i--)if(EP[EPS[i]].order.indexOf(k)>=0)return EPS[i];return ""}
 var CLIPS=window.CLIPS||[], app=document.getElementById("app"), side=document.getElementById("side"), q=document.getElementById("q");
 var LS={get:function(k,d){try{var v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 var seen=LS.get("av.seen",{}), autoplay=LS.get("av.auto",true);
@@ -239,7 +240,7 @@ function has(c,k){return c.main===k||c.also.indexOf(k)>=0}
 function inEp(c,e){return (c.ep||"ngulik")===e}
 function pub(c){return !c.arsip}
 function href(c){return "#/tonton/"+pad(c.id)+"-"+c.slug}
-function thumb(c){var p=seen[c.id],e=EP[c.ep||"ngulik"];return '<div class="thumb">'+(c.arsip?'<span class="badge">ARSIP</span>':'<span class="badge" style="background:'+e.col+'">'+(e.lab?"KOLAM":"EP "+e.no)+'</span>')+'<img src="t/'+pad(c.id)+'.jpg?'+c.ver+'" alt="" loading="lazy" width="640" height="360"><span class="dur">'+dur(c.dur)+'</span>'+(p?'<span class="seen"><i style="width:'+Math.round(p*100)+'%"></i></span>':'')+'</div>'}
+function thumb(c){var p=seen[c.id],e=EP[c.ep||"ngulik"];return '<div class="thumb">'+(c.arsip?'<span class="badge">ARSIP</span>':'<span class="badge" style="background:'+e.col+'">'+(e.lab?(e.badge||"KOLAM"):"EP "+e.no)+'</span>')+'<img src="t/'+pad(c.id)+'.jpg?'+c.ver+'" alt="" loading="lazy" width="640" height="360"><span class="dur">'+dur(c.dur)+'</span>'+(p?'<span class="seen"><i style="width:'+Math.round(p*100)+'%"></i></span>':'')+'</div>'}
 function toast(t){var el=document.getElementById("toast");el.textContent=t;el.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(function(){el.classList.remove("show")},2600)}
 
 /* theme */
