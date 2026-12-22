@@ -2230,5 +2230,19 @@ window.CLIPS=[
   "desc": "Surah Al-Fajr (Fajar), surah ke-89, dalam animasi kertas Kodok Studio. Tiga puluh tujuh adegan berupa perumpamaan: fajar dan sepuluh malam, kaum 'Ad, Samud, dan Fir'aun yang berbuat kerusakan, nikmat dan rezeki yang sempit sebagai ujian, anak yatim dan orang miskin yang diabaikan, hari ketika bumi diguncangkan, lalu panggilan kepada jiwa yang tenang. Malaikat tidak digambar, dan tidak ada tokoh di dalam api maupun di taman balasan. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
   "size": 54.8,
   "ver": 1797888716
+ },
+ {
+  "id": 266,
+  "ep": "kolam",
+  "arsip": false,
+  "slug": "al-gasyiyah",
+  "title": "Surah Al-Gāsyiyah (Hari Kiamat Yang Menghilangkan Kesadaran)",
+  "main": "kodok",
+  "also": [],
+  "dur": 329,
+  "qa": false,
+  "desc": "Surah Al-Gāsyiyah (Hari Kiamat Yang Menghilangkan Kesadaran), surah ke-88, dalam animasi kertas Kodok Studio. Dua puluh tujuh adegan berupa perumpamaan: kabar tentang hari Kiamat, wajah-wajah yang tertunduk dan wajah-wajah yang berseri, taman dengan mata air, dipan, gelas, bantal, dan permadani, lalu ajakan memperhatikan unta, langit, gunung, dan bumi. Nabi tidak digambar, dan tidak ada tokoh di dalam api maupun di taman balasan. Dilengkapi teks Arab Mushaf Standar Indonesia dan terjemahan dari Qur'an Kemenag. Sumber murotal: MP3 per ayat Mushaf Mu'allim, Syekh Muhammad Shiddiq Al-Minsyawi dengan anak-anak yang mengulang bacaan (archive.org).",
+  "size": 35.9,
+  "ver": 1797905130
  }
 ];
