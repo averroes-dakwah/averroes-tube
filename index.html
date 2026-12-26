@@ -255,11 +255,13 @@ paintTheme();
 document.getElementById("theme").onclick=function(){theme=theme==="dark"?"light":"dark";LS.set("av.theme",theme);paintTheme()};
 
 /* route */
+/* klip dobel yang sudah dihapus: link lamanya dibawa ke versi lengkap */
+var PINDAH={"31":3,"32":3,"33":24,"36":1,"287":299,"288":303,"289":298};
 function parse(){
   var h=location.hash.replace(/^#\/?/,""), parts=h.split("?"), path=parts[0], qs={};
   (parts[1]||"").split("&").forEach(function(kv){if(!kv)return;var i=kv.indexOf("=");qs[decodeURIComponent(kv.slice(0,i))]=decodeURIComponent(kv.slice(i+1).replace(/\+/g," "))});
   var m=path.match(/^tonton\/(\d+)/);
-  if(m){var c=CLIPS.filter(function(x){return x.id===+m[1]})[0];if(c)return {page:"watch",clip:c,asli:qs.asli==="1"}}
+  if(m){var c=CLIPS.filter(function(x){return x.id===(PINDAH[+m[1]]||+m[1])})[0];if(c)return {page:"watch",clip:c,asli:qs.asli==="1"}}
   var f=qs.f||"", ep=EP[qs.ep]?qs.ep:(SPK[f]?epOf(f):"");
   if(f==="arsip"&&!ep) ep="podcast";
   return {page:"home",f:f,q:qs.q||"",ep:ep};
