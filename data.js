@@ -553,60 +553,6 @@ window.CLIPS=[
   "ep": "ngulik"
  },
  {
-  "id": 31,
-  "slug": "ai-bukan-mukallaf",
-  "title": "AI bukan mukallaf, tapi bisa bekerja",
-  "main": "fida",
-  "also": [],
-  "dur": 47,
-  "qa": false,
-  "desc": "AI tidak terkena beban hukum seperti manusia yang baligh dan berakal. Ust. Fida' menjelaskan kenapa AI tetap bisa dipakai bekerja, dan siapa yang memikul tanggung jawabnya.",
-  "size": 1.7,
-  "ver": 1796139602,
-  "alt": {
-   "dur": 57,
-   "size": 1.5,
-   "ver": 1796136490
-  },
-  "ep": "ngulik"
- },
- {
-  "id": 32,
-  "slug": "apakah-ai-netral",
-  "title": "Benarkah AI itu netral?",
-  "main": "fida",
-  "also": [],
-  "dur": 57,
-  "qa": false,
-  "desc": "Benarkah AI itu netral? Ust. Fida' membahas bahwa hukum AI kembali pada penggunaannya, dan kenapa alat ini tidak sepenuhnya bebas nilai.",
-  "size": 2.1,
-  "ver": 1796140454,
-  "alt": {
-   "dur": 78,
-   "size": 2.1,
-   "ver": 1796136490
-  },
-  "ep": "ngulik"
- },
- {
-  "id": 33,
-  "slug": "ijtihad-tidak-membatalkan",
-  "title": "Ijtihad baru tidak membatalkan ijtihad lama",
-  "main": "fida",
-  "also": [],
-  "dur": 34,
-  "qa": false,
-  "desc": "Kaidah usul fikih: ijtihad baru tidak membatalkan ijtihad yang lama. Ust. Fida' menerapkannya pada fatwa dan pendapat seputar AI.",
-  "size": 1.5,
-  "ver": 1796140998,
-  "alt": {
-   "dur": 38,
-   "size": 1.2,
-   "ver": 1796136490
-  },
-  "ep": "ngulik"
- },
- {
   "id": 34,
   "slug": "nama-pada-karya-ai",
   "title": "Mencantumkan nama pada karya AI, bolehkah?",
@@ -638,24 +584,6 @@ window.CLIPS=[
   "alt": {
    "dur": 45,
    "size": 1.3,
-   "ver": 1796136490
-  },
-  "ep": "ngulik"
- },
- {
-  "id": 36,
-  "slug": "perlukah-tulis-dibantu-ai",
-  "title": "Perlukah menulis \"dibantu AI\"?",
-  "main": "fida",
-  "also": [],
-  "dur": 38,
-  "qa": false,
-  "desc": "Perlukah menulis keterangan \"dibantu AI\" pada karya kita? Ust. Fida' menjelaskan kapan keterangan itu dibutuhkan, misalnya pada buku dan jurnal.",
-  "size": 1.6,
-  "ver": 1796142708,
-  "alt": {
-   "dur": 47,
-   "size": 1.4,
    "ver": 1796136490
   },
   "ep": "ngulik"
@@ -2526,48 +2454,6 @@ window.CLIPS=[
   "ver": 1798283467
  },
  {
-  "id": 287,
-  "ep": "ep4",
-  "arsip": false,
-  "slug": "ragu-wudhu-batal-belum",
-  "title": "Habis wudhu, ragu batal atau belum?",
-  "main": "ade4",
-  "also": [],
-  "dur": 28,
-  "qa": false,
-  "desc": "Ade Setiawan mencontohkan penerapan kaidah fikih \"keyakinan tidak hilang karena keraguan\" saat kita ragu wudhu sudah batal atau belum. Teks Arab dan terjemahannya ditambahkan saat penyuntingan.",
-  "size": 1.5,
-  "ver": 1798283474
- },
- {
-  "id": 288,
-  "ep": "ep4",
-  "arsip": false,
-  "slug": "ibadah-sempit-muamalah-luas",
-  "title": "Kenapa ibadah sempit, muamalah luas?",
-  "main": "ade4",
-  "also": [],
-  "dur": 18,
-  "qa": false,
-  "desc": "Dua kaidah dasar yang saling berkebalikan: hukum asal ibadah dan hukum asal muamalah. Penjelasan singkat Ade Setiawan. Teks Arab dan terjemahannya ditambahkan saat penyuntingan.",
-  "size": 0.9,
-  "ver": 1798283475
- },
- {
-  "id": 289,
-  "ep": "ep4",
-  "arsip": false,
-  "slug": "belajar-fikih-ada-stepnya",
-  "title": "Belajar fikih itu ada stepnya",
-  "main": "ade4",
-  "also": [],
-  "dur": 27,
-  "qa": false,
-  "desc": "Ibnu Qudamah menulis kitab fikih berlapis, dari yang ringkas sampai yang lintas mazhab. Pesan Ade Setiawan: kalau baru mulai, mulailah dari yang kecil dulu.",
-  "size": 1.2,
-  "ver": 1798283485
- },
- {
   "id": 290,
   "ep": "ep4",
   "arsip": false,
@@ -2633,9 +2519,9 @@ window.CLIPS=[
   "also": [],
   "dur": 17,
   "qa": true,
-  "desc": "Penjelasan sederhana dari Kasjful Kurniawan: MCP itu semacam pintu bagi AI agent untuk mengambil konteks.",
-  "size": 0.9,
-  "ver": 1798283506
+  "desc": "Penjelasan sederhana dari Kasjful Kurniawan: MCP itu semacam pintu bagi AI agent untuk mengambil konteks. Dengan tampilan share screen.",
+  "size": 1.1,
+  "ver": 1798299486
  },
  {
   "id": 295,
@@ -2717,9 +2603,9 @@ window.CLIPS=[
   "also": [],
   "dur": 70,
   "qa": false,
-  "desc": "Ada pertanyaan yang harus dijawab cepat, tapi tidak mau jawabannya salah. Dari situ Kasjful Kurniawan membuat skill AI dengan mode tanya jawab, mode bab buku, dan pencarian nukilan kitab.",
-  "size": 3.2,
-  "ver": 1798292274
+  "desc": "Ada pertanyaan yang harus dijawab cepat, tapi tidak mau jawabannya salah. Dari situ Kasjful Kurniawan membuat skill AI dengan mode tanya jawab, mode bab buku, dan pencarian nukilan kitab. Dengan tampilan share screen.",
+  "size": 4.0,
+  "ver": 1798299510
  },
  {
   "id": 301,
@@ -2776,5 +2662,75 @@ window.CLIPS=[
   "desc": "Konten mendatangkan pengunjung, untuk produk sendiri maupun affiliate. Pesan Akh Bullah: mulai bangun kepercayaan dari sekarang, supaya saat dibutuhkan orang sudah mengenalmu.",
   "size": 2.8,
   "ver": 1798291684
+ },
+ {
+  "id": 305,
+  "ep": "ep4",
+  "arsip": false,
+  "slug": "cari-kitab-lewat-ai",
+  "title": "Cari kitab lewat AI: Turath.io dan Ketab Online",
+  "main": "kasjful",
+  "also": [],
+  "dur": 23,
+  "qa": false,
+  "desc": "Dengan API, AI bisa mencari ibarah langsung di perpustakaan kitab digital. Kasjful Kurniawan menunjukkan Turath.io dan Ketab Online lewat share screen.",
+  "size": 1.8,
+  "ver": 1798299449
+ },
+ {
+  "id": 306,
+  "ep": "ep4",
+  "arsip": false,
+  "slug": "satu-pertanyaan-banyak-situs-fatwa",
+  "title": "Satu pertanyaan, dicek ke banyak situs fatwa",
+  "main": "kasjful",
+  "also": [],
+  "dur": 27,
+  "qa": false,
+  "desc": "Biasanya kita mencari jawaban di satu website saja. Kasjful Kurniawan menyuruh AI agent mengecek Alifta, Islamweb, IslamQA, dan situs lain dalam beberapa menit.",
+  "size": 1.3,
+  "ver": 1798299449
+ },
+ {
+  "id": 307,
+  "ep": "ep4",
+  "arsip": false,
+  "slug": "sambungkan-qaf-ai-ke-claude",
+  "title": "Cara menyambungkan Qaf.ai ke Claude",
+  "main": "kasjful",
+  "also": [],
+  "dur": 44,
+  "qa": false,
+  "desc": "Demo Kasjful Kurniawan: bertanya di Qaf.ai yang terhubung ke kitab, lalu menyambungkannya ke Claude dengan menyalin alamat MCP atau lewat Connect App, tanpa hosting sendiri.",
+  "size": 3.9,
+  "ver": 1798299464
+ },
+ {
+  "id": 308,
+  "ep": "ep4",
+  "arsip": false,
+  "slug": "ai-pemeriksa-klaim-ai",
+  "title": "AI yang tugasnya memeriksa klaim AI",
+  "main": "kasjful",
+  "also": [],
+  "dur": 39,
+  "qa": false,
+  "desc": "Kasjful Kurniawan memakai Jev sebagai verifikator. Setiap klaim diberi nilai dan dibandingkan dengan bukti, dan klaim yang tidak didukung bukti dibuang dari tulisan.",
+  "size": 2.0,
+  "ver": 1798299485
+ },
+ {
+  "id": 309,
+  "ep": "ep4",
+  "arsip": false,
+  "slug": "tulisan-ai-terasa-manusia",
+  "title": "Tulisan AI, tapi terasa ditulis manusia",
+  "main": "kasjful",
+  "also": [],
+  "dur": 51,
+  "qa": false,
+  "desc": "Kasjful Kurniawan membuat skill parafrasa Islami supaya tulisan AI yang kaku jadi lebih mengalir. Contohnya buku motivasi ringan untuk menyemangati ibadah.",
+  "size": 2.1,
+  "ver": 1798299490
  }
 ];
