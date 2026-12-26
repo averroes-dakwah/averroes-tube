@@ -1257,11 +1257,11 @@ window.CLIPS=[
   "title": "AI cuma buat anak muda? Dua minggu, saya bisa",
   "main": "wisnu",
   "also": [],
-  "dur": 79,
+  "dur": 58,
   "qa": false,
   "desc": "Dulu Pak Wisnu mengira AI hanya untuk Gen Z. Berbekal satu petunjuk, \"tanya saja ke AI\", dalam sekitar dua minggu beliau sudah lancar memakainya.",
-  "size": 2.9,
-  "ver": 1797164894
+  "size": 2.6,
+  "ver": 1798301589
  },
  {
   "id": 202,
@@ -1271,11 +1271,11 @@ window.CLIPS=[
   "title": "Sekarang advisor saya adalah AI",
   "main": "wisnu",
   "also": [],
-  "dur": 24,
+  "dur": 20,
   "qa": false,
   "desc": "Portal kantor jadi dalam hitungan menit, dan untuk menimbang peluang bisnis, Pak Wisnu kini berdiskusi dengan AI.",
   "size": 0.9,
-  "ver": 1797164910
+  "ver": 1798301655
  },
  {
   "id": 203,
@@ -1285,11 +1285,11 @@ window.CLIPS=[
   "title": "Jangan terlalu simpel kalau bertanya ke AI",
   "main": "wisnu",
   "also": [],
-  "dur": 57,
+  "dur": 44,
   "qa": false,
   "desc": "Satu kalimat pendek tidak cukup. Pak Wisnu mencontohkan cara bertanya yang rinci supaya AI paham maksud kita. Saham di sini hanya contoh, bukan ajakan.",
-  "size": 2.1,
-  "ver": 1797164950
+  "size": 1.8,
+  "ver": 1798301790
  },
  {
   "id": 204,
@@ -1299,11 +1299,11 @@ window.CLIPS=[
   "title": "Belajar AI tidak perlu berbulan-bulan",
   "main": "wisnu",
   "also": [],
-  "dur": 21,
+  "dur": 16,
   "qa": false,
   "desc": "Menurut Pak Wisnu, menguasai AI tidak perlu berbulan-bulan. Obrolannya menarik sampai betah dari subuh hingga malam.",
-  "size": 0.7,
-  "ver": 1797164964
+  "size": 0.8,
+  "ver": 1798301846
  },
  {
   "id": 205,
@@ -1313,11 +1313,11 @@ window.CLIPS=[
   "title": "AI itu bukan 100% benar",
   "main": "wisnu",
   "also": [],
-  "dur": 27,
+  "dur": 23,
   "qa": false,
   "desc": "Jawaban AI tidak selalu benar. Pak Wisnu selalu memeriksa ulang, termasuk membandingkannya dengan empat atau lima AI lain.",
-  "size": 1,
-  "ver": 1797164984
+  "size": 0.9,
+  "ver": 1798301937
  },
  {
   "id": 206,
@@ -1327,11 +1327,11 @@ window.CLIPS=[
   "title": "Jangan malu belajar: AI tidak akan gosip",
   "main": "wisnu",
   "also": [],
-  "dur": 46,
+  "dur": 36,
   "qa": false,
   "desc": "AI tidak punya perasaan dan tidak akan bergosip. Pesan Pak Wisnu untuk yang masih malu atau takut ditertawakan saat belajar.",
-  "size": 1.7,
-  "ver": 1797165014
+  "size": 1.6,
+  "ver": 1798302078
  },
  {
   "id": 207,
@@ -1341,11 +1341,11 @@ window.CLIPS=[
   "title": "Jadwal dan laporan, AI yang mengingatkan",
   "main": "wisnu",
   "also": [],
-  "dur": 50,
+  "dur": 40,
   "qa": false,
   "desc": "Cukup beri tahu tanggal dan acaranya, AI yang mengingatkan. Pak Wisnu menerima laporan otomatis pagi, siang, dan sore.",
   "size": 1.9,
-  "ver": 1797165048
+  "ver": 1798302224
  },
  {
   "id": 208,
@@ -1355,11 +1355,11 @@ window.CLIPS=[
   "title": "Mulai lagi dari nol, seminggu sudah bisa",
   "main": "wisnu",
   "also": [],
-  "dur": 84,
+  "dur": 64,
   "qa": false,
   "desc": "Sejak usia 40 Pak Wisnu hanya memantau usahanya lewat telepon dan tidak pernah membuka laptop. Untuk belajar AI beliau mulai lagi dari nol.",
-  "size": 4.7,
-  "ver": 1797165106
+  "size": 2.9,
+  "ver": 1798302422
  },
  {
   "id": 209,
@@ -1369,11 +1369,11 @@ window.CLIPS=[
   "title": "Merasa sudah tua? Yang 60 pun masih bisa",
   "main": "wisnu",
   "also": [],
-  "dur": 53,
+  "dur": 42,
   "qa": false,
   "desc": "Merasa sudah terlalu tua untuk AI? Pak Wisnu, yang mengaku gaptek sekitar sepuluh tahun, menunjukkan bahwa masih bisa mengejar.",
-  "size": 3.2,
-  "ver": 1797165140
+  "size": 1.8,
+  "ver": 1798302571
  },
  {
   "id": 210,
@@ -1383,11 +1383,11 @@ window.CLIPS=[
   "title": "AI bukan menutup peluang, semua bisa punya skill",
   "main": "sam",
   "also": [],
-  "dur": 63,
+  "dur": 50,
   "qa": false,
   "desc": "Dulu membuat website atau aplikasi hanya bisa dikerjakan programmer. Menurut Sam, AI justru memberi semua orang kesempatan punya skill.",
-  "size": 3.2,
-  "ver": 1797166780
+  "size": 2.4,
+  "ver": 1798302752
  },
  {
   "id": 211,
@@ -1397,11 +1397,11 @@ window.CLIPS=[
   "title": "AI itu sebenarnya tidak pintar?",
   "main": "sam",
   "also": [],
-  "dur": 33,
+  "dur": 27,
   "qa": false,
   "desc": "Sam berpendapat AI itu tidak pintar: ia hanya punya ingatan besar, dan harus dilatih oleh pemakainya.",
-  "size": 1.7,
-  "ver": 1797165202
+  "size": 1.3,
+  "ver": 1798302849
  },
  {
   "id": 212,
@@ -1411,11 +1411,11 @@ window.CLIPS=[
   "title": "Hasil kerja AI bisa dijual sebagai skill",
   "main": "sam",
   "also": [],
-  "dur": 28,
+  "dur": 24,
   "qa": false,
   "desc": "Sam bercerita bagaimana hasil kerja agen AI-nya ia kemas menjadi skill, lalu dijual.",
-  "size": 1.5,
-  "ver": 1797165214
+  "size": 1.2,
+  "ver": 1798302930
  },
  {
   "id": 213,
@@ -1425,11 +1425,11 @@ window.CLIPS=[
   "title": "Tidak bisa membuatnya? AI yang kerjakan",
   "main": "sam",
   "also": [],
-  "dur": 51,
+  "dur": 41,
   "qa": false,
   "desc": "Pesanan undangan digital dan aplikasi perhitungan konstruksi, dua hal yang tidak Sam kuasai. Ia menerima pesanannya dan AI yang mengerjakan.",
-  "size": 2.5,
-  "ver": 1797165248
+  "size": 2.0,
+  "ver": 1798303053
  },
  {
   "id": 214,
@@ -1439,11 +1439,11 @@ window.CLIPS=[
   "title": "Yang penting sekarang: ide dan rencana",
   "main": "sam",
   "also": [],
-  "dur": 40,
+  "dur": 33,
   "qa": false,
   "desc": "Sam meminta agennya mempelajari cara membuat clipper video, lalu menjual skill itu. Menurutnya modal sekarang adalah ide dan rencana.",
-  "size": 2.1,
-  "ver": 1797165266
+  "size": 1.7,
+  "ver": 1798303166
  },
  {
   "id": 215,
@@ -1453,11 +1453,11 @@ window.CLIPS=[
   "title": "Yang membatasi AI itu kita sendiri",
   "main": "sam",
   "also": [],
-  "dur": 23,
+  "dur": 20,
   "qa": false,
   "desc": "Menurut Sam, yang membatasi kemampuan AI adalah pemakainya. AI tidak punya skill, kitalah yang memberinya.",
   "size": 1.2,
-  "ver": 1797165278
+  "ver": 1798303236
  },
  {
   "id": 216,
@@ -1467,11 +1467,11 @@ window.CLIPS=[
   "title": "Bukan belajar AI, tapi mengajari AI",
   "main": "sam",
   "also": [],
-  "dur": 72,
+  "dur": 52,
   "qa": false,
   "desc": "Pandangan terbalik dari Sam: bukan kita yang belajar AI, tapi kita yang mengajari AI. Kata kuncinya brainstorming.",
-  "size": 3.7,
-  "ver": 1797165310
+  "size": 2.5,
+  "ver": 1798303408
  },
  {
   "id": 217,
@@ -1481,11 +1481,11 @@ window.CLIPS=[
   "title": "Zaman jualan prompt sudah lewat?",
   "main": "sam",
   "also": [],
-  "dur": 53,
+  "dur": 42,
   "qa": false,
   "desc": "Menurut Sam zaman menjual prompt sudah lewat. Sekarang cukup beri perintah dan biarkan AI yang berpikir.",
-  "size": 2.8,
-  "ver": 1797165334
+  "size": 2.1,
+  "ver": 1798303540
  },
  {
   "id": 218,
@@ -1495,11 +1495,11 @@ window.CLIPS=[
   "title": "Lulusan Madinah, bukan programmer",
   "main": "ferdian",
   "also": [],
-  "dur": 19,
+  "dur": 17,
   "qa": false,
   "desc": "Ust. Ferdian memperkenalkan diri: kuliah di Madinah, bukan programmer, hanya pengajar yang tergerak untuk belajar.",
   "size": 0.8,
-  "ver": 1797165348
+  "ver": 1798305690
  },
  {
   "id": 219,
@@ -1509,11 +1509,11 @@ window.CLIPS=[
   "title": "Rapat cukup 30 menit, sambil berdiri?",
   "main": "ferdian",
   "also": [],
-  "dur": 24,
+  "dur": 21,
   "qa": false,
   "desc": "Perusahaan besar punya waktu yang sama, 24 jam. Ust. Ferdian bercerita tentang rapat yang cukup 30 menit sambil berdiri.",
-  "size": 1,
-  "ver": 1797165366
+  "size": 1.1,
+  "ver": 1798303659
  },
  {
   "id": 220,
@@ -1523,11 +1523,11 @@ window.CLIPS=[
   "title": "Guru itu pendidik, bukan perekap data",
   "main": "ferdian",
   "also": [],
-  "dur": 28,
+  "dur": 26,
   "qa": false,
   "desc": "Ust. Ferdian paling malas merekap berjam-jam. Tujuannya: guru kembali menjadi pendidik, bukan pengurus data.",
-  "size": 1,
-  "ver": 1797165384
+  "size": 1.3,
+  "ver": 1798303747
  },
  {
   "id": 221,
@@ -1537,11 +1537,11 @@ window.CLIPS=[
   "title": "Rekap 2 hari begadang, kini tinggal salin",
   "main": "ferdian",
   "also": [],
-  "dur": 101,
+  "dur": 70,
   "qa": false,
   "desc": "Di pondoknya ada sekitar 90 sesi mengajar sehari. Rekap kehadiran guru yang dulu memakan dua hari begadang tiga orang, kini tinggal salin dan kirim.",
-  "size": 4,
-  "ver": 1797165452
+  "size": 3.5,
+  "ver": 1798303988
  },
  {
   "id": 222,
@@ -1551,11 +1551,11 @@ window.CLIPS=[
   "title": "Agen AI yang mencari beasiswa tiap hari",
   "main": "ferdian",
   "also": [],
-  "dur": 55,
+  "dur": 47,
   "qa": false,
   "desc": "Ust. Ferdian membuat agen AI yang setiap hari mengunggah empat konten beasiswa untuk santri dan wali santri.",
   "size": 2.4,
-  "ver": 1797165490
+  "ver": 1798304166
  },
  {
   "id": 223,
@@ -1565,11 +1565,11 @@ window.CLIPS=[
   "title": "Nilai rendah bukan penghalang beasiswa",
   "main": "ferdian",
   "also": [],
-  "dur": 69,
+  "dur": 48,
   "qa": false,
   "desc": "Ada beasiswa tanpa TOEFL dan tanpa nilai tinggi. Ust. Ferdian ingin santri tahu bahwa peluang mereka di luar sana banyak.",
-  "size": 2.7,
-  "ver": 1797165538
+  "size": 2.4,
+  "ver": 1798304337
  },
  {
   "id": 224,
@@ -1579,11 +1579,11 @@ window.CLIPS=[
   "title": "Bikin surat lembaga cukup dari Telegram",
   "main": "ferdian",
   "also": [],
-  "dur": 59,
+  "dur": 51,
   "qa": false,
   "desc": "Alur pembuatan surat dijadikan skill dan dihubungkan ke bot Telegram. Staf yang membuat, Ust. Ferdian tinggal meninjau dan menyetujui.",
-  "size": 2.5,
-  "ver": 1797165582
+  "size": 2.4,
+  "ver": 1798304523
  },
  {
   "id": 225,
@@ -1593,11 +1593,11 @@ window.CLIPS=[
   "title": "AI yang ingat ulang tahun tiap karyawan",
   "main": "ferdian",
   "also": [],
-  "dur": 40,
+  "dur": 28,
   "qa": false,
   "desc": "Dari data tanggal lahir saja, AI mengingatkan siapa yang berulang tahun setiap hari. Hal kecil yang membuat karyawan senang.",
-  "size": 1.6,
-  "ver": 1797165612
+  "size": 1.4,
+  "ver": 1798304643
  },
  {
   "id": 226,
@@ -1607,11 +1607,11 @@ window.CLIPS=[
   "title": "Belajar agama murni dari AI, bolehkah?",
   "main": "ferdian",
   "also": [],
-  "dur": 76,
+  "dur": 63,
   "qa": true,
   "desc": "Seorang peserta bertanya: bagaimana kalau belajar agama murni dari AI? Jawaban Ust. Ferdian: boleh, asalkan dikonfirmasi ke guru.",
-  "size": 2.9,
-  "ver": 1797165666
+  "size": 3.0,
+  "ver": 1798304868
  },
  {
   "id": 227,
@@ -1621,11 +1621,11 @@ window.CLIPS=[
   "title": "Di zaman AI, tetap perlu guru",
   "main": "ferdian",
   "also": [],
-  "dur": 39,
+  "dur": 32,
   "qa": true,
   "desc": "Kenapa Ust. Ferdian masih kuliah? Karena tetap perlu guru. Konfirmasi ke guru adalah kebiasaan yang perlu dijaga di zaman AI.",
-  "size": 1.7,
-  "ver": 1797165692
+  "size": 1.6,
+  "ver": 1798304985
  },
  {
   "id": 228,
@@ -1635,11 +1635,11 @@ window.CLIPS=[
   "title": "70 surat sehari, selesai sendiri",
   "main": "ferdian",
   "also": [],
-  "dur": 38,
+  "dur": 32,
   "qa": true,
   "desc": "Agenda besar dengan 70 surat undangan dalam sehari, yang biasanya ditangani tiga orang, kini selesai dikerjakan sendiri.",
   "size": 1.6,
-  "ver": 1797165720
+  "ver": 1798305098
  },
  {
   "id": 229,
@@ -1649,11 +1649,11 @@ window.CLIPS=[
   "title": "Otomatisasi jangan cuma memudahkan pengelola",
   "main": "ferdian",
   "also": [],
-  "dur": 30,
+  "dur": 23,
   "qa": true,
   "desc": "Otomatisasi sering hanya memudahkan pengelola. Ust. Ferdian mengingatkan untuk melihat juga kebutuhan dan kemampuan pihak penerimanya.",
-  "size": 1.2,
-  "ver": 1797165742
+  "size": 1.0,
+  "ver": 1798305180
  },
  {
   "id": 230,
@@ -1663,11 +1663,11 @@ window.CLIPS=[
   "title": "Harapan saya: guru kembali mengajar",
   "main": "ferdian",
   "also": [],
-  "dur": 30,
+  "dur": 23,
   "qa": false,
   "desc": "Harapan penutup Ust. Ferdian: guru kembali mengajar, HR fokus mengembangkan karyawan, dan lembaga punya data yang bersih.",
   "size": 1.1,
-  "ver": 1797165762
+  "ver": 1798305248
  },
  {
   "id": 231,
@@ -1677,11 +1677,11 @@ window.CLIPS=[
   "title": "Saya menyebutnya Khadimul Amanah",
   "main": "ferdian",
   "also": [],
-  "dur": 41,
+  "dur": 31,
   "qa": false,
   "desc": "Dari gelar Khadimul Haramain, Ust. Ferdian menyebut perannya Khadimul Amanah: menjaga agar amanah tiap peran berjalan semestinya.",
-  "size": 1.7,
-  "ver": 1797165792
+  "size": 1.5,
+  "ver": 1798305803
  },
  {
   "id": 232,
@@ -1691,11 +1691,11 @@ window.CLIPS=[
   "title": "Presentasi S2 beres berkat NotebookLM",
   "main": "ferdian",
   "also": [],
-  "dur": 37,
+  "dur": 31,
   "qa": false,
   "desc": "Cerita Ust. Ferdian menyiapkan presentasi kuliah S2: sumbernya dimasukkan ke NotebookLM, dijadikan podcast 30 menit, lalu langsung presentasi.",
-  "size": 1.5,
-  "ver": 1797165818
+  "size": 1.6,
+  "ver": 1798305492
  },
  {
   "id": 233,
