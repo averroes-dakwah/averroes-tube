@@ -12,7 +12,7 @@
   --chip:rgba(0,0,0,.05); --chip-h:rgba(0,0,0,.1); --chip-on:#0f0f0f; --chip-on-fg:#fff;
   --hover:rgba(0,0,0,.05); --active:rgba(0,0,0,.1); --box:rgba(0,0,0,.05);
   --search-bg:#fff; --search-line:#ccc; --search-btn:#f8f8f8; --accent:#E63B2E; --focus:#1c62b9;
-  --header-h:56px; --ep1:#E63B2E; --ep2:#1F8F5A; --ep3:#2E5BE6; --kolam:#5B9A32; --madkhal:#C2872B; --side-w:240px; --mini-w:72px;
+  --header-h:56px; --ep1:#E63B2E; --ep2:#1F8F5A; --ep3:#2E5BE6; --ep4:#5A5752; --kolam:#5B9A32; --madkhal:#C2872B; --side-w:240px; --mini-w:72px;
 }
 :root[data-theme="dark"]{
   --bg:#0f0f0f; --fg:#f1f1f1; --fg2:#aaa; --line:rgba(255,255,255,.2);
@@ -212,12 +212,17 @@ var SPK={
   sam:{name:"Sam",role:"Praktisi AI agent",col:"#4A57A8",ini:"S"},
   ferdian:{name:"Ust. Ferdian, B.A.",role:"Ustadz & praktisi AI",col:"#D8492E",ini:"F"},
   dery3:{name:"Dery M, S.T.",role:"Builder AI agent · moderator",col:"#C99600",ini:"D"},
+  bullah:{name:"Akh Bullah",role:"Founder KREFA",col:"#E63B2E",ini:"B"},
+  kasjful:{name:"Kasjful Kurniawan",role:"Praktisi AI agent",col:"#2E5BE6",ini:"K"},
+  ade4:{name:"Ade Setiawan",role:"Moderator & pembahas fikih",col:"#F07A2B",ini:"A"},
+  diskusi:{name:"Sesi diskusi",role:"Potongan obrolan",col:"#777",ini:"#"},
   penanya:{name:"Peserta",role:"Pertanyaan peserta",col:"#777",ini:"?"},
   kodok:{name:"Kodok Studio",role:"Animasi kertas · @kodok.studio",col:"#5B9A32",ini:"K"}
 };
 /* episodes, newest first; each one is its own section on the home page */
-var EPS=["madkhal","ep3","podcast","ngulik","kolam"];
+var EPS=["ep4","madkhal","ep3","podcast","ngulik","kolam"];
 var EP={
+  ep4:{no:4,name:"Ngonten, AI, dan Belajar Fikih",kind:"Diskusi Online",date:"Jumat, 25 Desember 2026",short:"25 Des 2026",col:"var(--ep4)",order:["bullah","ade4","kasjful"],tag:"#DiskusiAverroes"},
   ep3:{no:3,name:"Umur 50 Bisa Pakai AI Agent. Kamu Kapan?!",kind:"Podcast Averroes",date:"Minggu, 13 Desember 2026",short:"13 Des 2026",col:"var(--ep3)",order:["wisnu","sam","ferdian","dery3"],tag:"#PodcastAverroes"},
   podcast:{no:2,name:"Ustadz, Bos Kopi & Kreator Ngobrolin AI?!",kind:"Podcast Spesial",date:"Minggu, 6 Desember 2026",short:"6 Des 2026",col:"var(--ep2)",order:["adni","fano","ogut"],tag:"#PodcastAverroes"},
   ngulik:{no:1,name:"Ngulik AI Agent",kind:"Grand Opening Averroes",date:"Sabtu, 28 November 2026",short:"28 Nov 2026",col:"var(--ep1)",order:["fida","devin","andika","dery","ade"],tag:"#NgulikAIAgent"},
