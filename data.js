@@ -2297,7 +2297,7 @@ window.CLIPS=[
   "qa": false,
   "desc": "Pintu masuk ilmu fiqih: arti fiqih secara bahasa, syar'i, dan istilah, apa yang dibahas fiqih, buah dan keutamaannya, serta kapan belajar fiqih menjadi fardhu 'ain dan fardhu kifayah. Animasi 3D Kodok Studio bersama Zaid dan Ustadz. Para sahabat, tabi'in, dan imam tidak digambar sebagai tokoh, hanya sebagai lentera; Nabi tidak digambar. Sumber: Haqibah at-Ta'hil al-Fiqhi jilid 1, bagian al-Madkhal ila al-Fiqh al-Islami (D. Amir Bahjat).",
   "size": 27.4,
-  "ver": 1797931711
+  "ver": 1798897954
  },
  {
   "id": 276,
@@ -2311,7 +2311,7 @@ window.CLIPS=[
   "qa": false,
   "desc": "Fiqih dalam empat babak sejarah, lalu babak pertama: masa tasyri'. Fase Makkah dan Madinah, bagaimana hukum turun lewat Al-Qur'an dan Sunnah, turun secara bertahap, dan para sahabat yang dilatih berijtihad. Animasi 3D Kodok Studio bersama Zaid dan Ustadz. Para sahabat, tabi'in, dan imam tidak digambar sebagai tokoh, hanya sebagai lentera; Nabi tidak digambar. Sumber: Haqibah at-Ta'hil al-Fiqhi jilid 1, bagian al-Madkhal ila al-Fiqh al-Islami (D. Amir Bahjat).",
   "size": 18.4,
-  "ver": 1797931711
+  "ver": 1798897954
  },
  {
   "id": 277,
@@ -2325,7 +2325,7 @@ window.CLIPS=[
   "qa": false,
   "desc": "Setelah wahyu berhenti, fiqih terus berjalan: 130 sahabat pemberi fatwa, tiga kota dan tiga madrasah (Madinah, Makkah, Irak), generasi tabi'in, serta rantai guru-murid Irak dan Hijaz yang mengantar ke para imam. Animasi 3D Kodok Studio bersama Zaid dan Ustadz. Para sahabat, tabi'in, dan imam tidak digambar sebagai tokoh, hanya sebagai lentera; Nabi tidak digambar. Sumber: Haqibah at-Ta'hil al-Fiqhi jilid 1, bagian al-Madkhal ila al-Fiqh al-Islami (D. Amir Bahjat).",
   "size": 19.2,
-  "ver": 1797931711
+  "ver": 1798897954
  },
  {
   "id": 278,
@@ -2339,7 +2339,7 @@ window.CLIPS=[
   "qa": false,
   "desc": "Garis waktu empat imam, mazhab-mazhab yang tidak lagi diikuti, kisah Abu Hanifah si \"pasak\" dan tiang yang ia sanggup buktikan emas, lalu tiga fase perjalanan mazhab Hanafi. Animasi 3D Kodok Studio bersama Zaid dan Ustadz. Para sahabat, tabi'in, dan imam tidak digambar sebagai tokoh, hanya sebagai lentera; Nabi tidak digambar. Sumber: Haqibah at-Ta'hil al-Fiqhi jilid 1, bagian al-Madkhal ila al-Fiqh al-Islami (D. Amir Bahjat).",
   "size": 25.5,
-  "ver": 1797931711
+  "ver": 1798897954
  },
  {
   "id": 279,
@@ -2353,7 +2353,7 @@ window.CLIPS=[
   "qa": false,
   "desc": "Imam Malik yang tak segan berkata \"aku tidak tahu\" dan baru berfatwa setelah 70 ulama bersaksi, perjalanan mazhab Maliki, Imam Syafi'i yang membagi malamnya menjadi tiga, qaul qadim dan qaul jadid, serta perjalanan mazhab Syafi'i. Animasi 3D Kodok Studio bersama Zaid dan Ustadz. Para sahabat, tabi'in, dan imam tidak digambar sebagai tokoh, hanya sebagai lentera; Nabi tidak digambar. Sumber: Haqibah at-Ta'hil al-Fiqhi jilid 1, bagian al-Madkhal ila al-Fiqh al-Islami (D. Amir Bahjat).",
   "size": 27.3,
-  "ver": 1797931711
+  "ver": 1798897954
  },
  {
   "id": 280,
@@ -2366,8 +2366,8 @@ window.CLIPS=[
   "dur": 234,
   "qa": false,
   "desc": "Imam Ahmad yang mengamalkan setiap hadits yang ia tulis, sampai upah bekam satu dinar, tahap-tahap terbentuknya mazhab Hanbali, empat mazhab yang tujuannya satu, dan lima hal yang disepakati tentang sikap bermazhab. Animasi 3D Kodok Studio bersama Zaid dan Ustadz. Para sahabat, tabi'in, dan imam tidak digambar sebagai tokoh, hanya sebagai lentera; Nabi tidak digambar. Sumber: Haqibah at-Ta'hil al-Fiqhi jilid 1, bagian al-Madkhal ila al-Fiqh al-Islami (D. Amir Bahjat).",
-  "size": 15.7,
-  "ver": 1797931712
+  "size": 25.8,
+  "ver": 1798897954
  },
  {
   "id": 281,
